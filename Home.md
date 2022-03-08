@@ -19,10 +19,10 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | Toto (2*)  | Tutu (3*)  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  |
-| **Configuration**  |   |   |   |   |   |   |
-| **Documentation**  |   |   |   |   |   |   |
-| **Sécurisation**  |   |   |   |   |   |   |
+| **Analyse**  | Kouetcheu Brice  | Kouetcheu Brice  | Nechifor Bogdan  | Nechifor Bogdan  | Pourbaix Michaël  | Pourbaix Michaël  |
+| **Configuration**  |  Kouetcheu Brice | Nechifor Bogdan  |  Pourbaix Michaël |  Nechifor Bogdan |  Kouetcheu Brice |  Pourbaix Michaël |
+| **Documentation**  | Pourbaix Michaël  |  Kouetcheu Brice |  Nechifor Bogdan |  Pourbaix Michaël | Nechifor Bogdan  |  Kouetcheu Brice |
+| **Sécurisation**  |  Nechifor Bogdan | Kouetcheu Brice  | Kouetcheu Brice |  Pourbaix Michaël |  Pourbaix Michaël |  Nechifor Bogdan |
 
 
 ## Plan de travail
