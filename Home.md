@@ -4,12 +4,18 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 ## Informations sur le groupe
 
-* Membres du groupe
+### Membres du groupe:
+- Nechifor Bogdan 
+- Kouetcheu Brice 
+- Pourbaix Michaël
+
 * Lien vers le Docker Hub
 
 ## Répartition des tâches
+- Nechifor Bogdan : Analyse mail et intranet, config mail et web, doc voIp et mail, secu proto et dns
+- Kouetcheu Brice : Analyse Dns et Web, config voIp et Dns, doc Web et Proto, secu Intranet et Mail
+- Pourbaix Michaël : Analyse proto et VoIp, config proto et intranet, doc intranet et dns, secu Web et VoIp
 
-**ATTENTION** : Certaines étapes valent 2 étoiles, d'autres 3.  Assurez-vous bien que votre répartition permette à chaque étudiant d'obtenir 5 étoiles pour chaque compétence de base! 
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
