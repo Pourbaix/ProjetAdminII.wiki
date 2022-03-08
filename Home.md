@@ -12,9 +12,9 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 * Lien vers le Docker Hub
 
 ## Répartition des tâches
-- Nechifor Bogdan : Analyse mail et intranet, config mail et web, doc voIp et mail, secu proto et dns
+- Nechifor Bogdan : Analyse mail et intranet, config mail et web, doc voIp et intranet, secu proto et dns
 - Kouetcheu Brice : Analyse Dns et Web, config voIp et Dns, doc Web et Proto, secu Intranet et Mail
-- Pourbaix Michaël : Analyse proto et VoIp, config proto et intranet, doc intranet et dns, secu Web et VoIp
+- Pourbaix Michaël : Analyse proto et VoIp, config proto et intranet, doc mail et dns, secu Web et VoIp
 
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
