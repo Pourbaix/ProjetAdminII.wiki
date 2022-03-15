@@ -18,6 +18,12 @@
 * [[Documentation du service MAIL]]
 * [[Sécurisation du service MAIL]]
 
+# Services internes
+* [[Analyse services internes]]
+* [[Etat des configurations du services internes]]
+* [[Documentation du services internes]]
+* [[Sécurisation du services internes]]
+
 # Prototype
 
 * [[Analyse et schéma]]
