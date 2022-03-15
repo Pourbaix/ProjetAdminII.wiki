@@ -30,7 +30,7 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 | Semaine  | A terminer  |
 |---|---|
 | S4  | Mise en place des outils  |
-| S5  | Configuration DNS   |
+| S5  | Analyse DNS + Configuration DNS    |
 | S6  |  |
 | S7  |   |
 | S8  |   |
