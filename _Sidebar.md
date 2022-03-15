@@ -27,7 +27,7 @@
 # Service voIP
 * [[Analyse service voIP]]
 * [[Etat des configurations du service voIP]]
-* [[Documentation du service voIPs]]
+* [[Documentation du service voIP]]
 * [[Sécurisation du service voIP]]
 
 
