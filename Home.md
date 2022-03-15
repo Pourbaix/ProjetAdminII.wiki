@@ -9,7 +9,6 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 - Kouetcheu Brice 
 - Pourbaix Michaël
 
-* Lien vers le Docker Hub
 
 ## Répartition des tâches
 - Nechifor Bogdan : Analyse mail et intranet, config mail et web, doc voIp et intranet, secu proto et dns
