@@ -8,7 +8,7 @@ Suite à une réflexion sur la structure de notre prototype, nous sommes conscie
 ### Avantages :
 
 - Docker nous offre une portabilité au niveau des configurations, c’est-à-dire qu’il est plutôt simple de déplacer nos configurations d’une machine à une autre grâce aux conteneurs.
-- Les VPS  et le système de nom domaine mis en places, nous permettent un partage des ressources et un réalisme plus poussé au niveau du networking.
+- Les VPS  et le système de nom de domaine mis en places, nous permettent un partage des ressources et un réalisme plus poussé au niveau du networking.
 
 ### Désavantages :
 
@@ -22,20 +22,35 @@ Suite à une réflexion sur la structure de notre prototype, nous sommes conscie
 
 # Schéma du prototype :
 
-![DiagramProto drawio](https://user-images.githubusercontent.com/71372371/158594041-074efebb-4ae7-4923-942d-777b31e045cb.png)
+![DiagramProto drawio](https://user-images.githubusercontent.com/71372371/158595365-722bb63d-ee80-4daf-afa5-243aeda8780b.png)
 
 # Explication du schéma :
 
-Nous avons choisi un modèle qui répartit nos services sur les trois VPS de cette manière:
+## Nous avons choisi un modèle qui répartit nos services sur les trois VPS de cette manière:
 
-* Zone de services internes (DMZ) : 
-Simulée par le VPS “ ”, cette zone contient tous les services internes et qui ne doivent pas être exposé à internet. On y retrouve le serveur de données de l’entreprise, le SOA interne et le résolveur.
+### Zone de **services internes**: 
 
-* Zone de services externes :
-Simulée par le VPS “ ”, cette zone contient tous les services externes qui doivent être accessibles depuis internet pour les clients ou les employés. Elle contient un SOA publique, le service de VoIP, un serveur Web et un serveur Mail.
+Géré par le VPS “ ”, cette zone contient tous les services internes et qui ne doivent pas être exposé à internet. On y retrouve: 
 
-* Zone pour les pc de l’entreprise :
-Simulée par le VPS “ ”, cette zone contient les machines des employés qui doivent pouvoir accéder aux services internes et à internet.
+- Le serveur de données de l’entreprise
+- Le SOA interne 
+- Le résolveur
+
+### Zone de services externes (DMZ):
+
+Géré par le VPS “ ”, cette zone contient tous les services externes qui doivent être accessibles depuis internet pour les clients ou les employés.
+Elle contient:
+
+- Un SOA publique
+- Le service de VoIP
+- Un serveur Web 
+- Un serveur Mail
+
+### Zone pour les pc de l’entreprise:
+
+Géré par le VPS “ ”, cette zone contient:
+
+- les machines des employés qui doivent pouvoir accéder aux services internes et à internet
 
 
 
