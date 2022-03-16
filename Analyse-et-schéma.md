@@ -22,11 +22,11 @@ Suite à une réflexion sur la structure de notre prototype, nous sommes conscie
 
 # Schéma du prototype :
 
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/71372371/158593223-febe7b55-3b37-4ce5-9843-e3ad9a5e1912.png)
+![DiagramProto drawio](https://user-images.githubusercontent.com/71372371/158594041-074efebb-4ae7-4923-942d-777b31e045cb.png)
 
 # Explication du schéma :
 
-Nous avons choisi un modèle qui répartit nos services sur les trois VPS :
+Nous avons choisi un modèle qui répartit nos services sur les trois VPS de cette manière:
 
 * Zone de services internes (DMZ) : 
 Simulée par le VPS “ ”, cette zone contient tous les services internes et qui ne doivent pas être exposé à internet. On y retrouve le serveur de données de l’entreprise, le SOA interne et le résolveur.
