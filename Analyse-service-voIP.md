@@ -1,7 +1,6 @@
 # Besoins techniques
 
 
-
 # Solutions existantes
 
 
