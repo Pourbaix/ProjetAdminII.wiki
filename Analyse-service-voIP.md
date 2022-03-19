@@ -1,9 +1,18 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
+Le client à une demande importante vis-à-vis du service VoIP.
+
+En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins suivants:
+
+- Tous les employés doivent disposer d'une boîte leurs permettant de recevoir des messages vocaux.
+
+- L'adresse de contact de l'entreprise est contact@woodytoys.be
+
+- Tous les appels entrant doivent passer par le secrétaria.
+
+- Voici la liste exhaustive des postes VoIP disponibles:
 
 
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
 
 # Identification et comparaison des solutions possibles
 
