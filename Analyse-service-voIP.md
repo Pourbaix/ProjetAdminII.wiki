@@ -10,7 +10,17 @@ En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins
 
 - Tous les appels entrant doivent passer par le secrétaria.
 
-- Voici la liste exhaustive des postes VoIP disponibles:
+### Voici la liste exhaustive des postes VoIP disponibles:
+
+1. Un poste pour les ouvriers (dans le hangar et dans leur atelier), qui leurs permettent de joindre les autres département de l'entreprise (en interne).
+
+2. Un poste pour la secrétaire, qui sera muni d'un pc possédant un soft pour lui permettre de contacter n'importe qui.
+
+3. Un poste pour le service comptable, avec un numéro pour les deux bureaux afin de contacte un des comptable le plus vite possible et un numéro spécifique par bureau. À noter que les comptable peuvent joindre l'extérieur et toute l'entreprise à l'exception du directeur.
+
+4. Un poste pour les commerciaux, où ils disposerons d'un numéro leurs permettant de joindre l'extérieur et l'entreprise à l'exception du directeur. Il faut également prévoir qu'ils puissent utiliser leurs smartphones en déplacement via la téléphonie IP.
+
+4. Finalement mais pas des moindres, un poste pour le directeur, lui permettant de joindre tous les postes de l'entreprise ainsi que l'extérieur. À noter que sont numéro ne peut pas être join directement par les membres de l'entreprise, et doivent impérativement être redirigé par la secrétaire vers son bureau.
 
 
 
