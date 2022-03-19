@@ -37,10 +37,12 @@ VoIP, abrégé de Voice over Internet Protocol, est un protocole permettant la t
 - A. 
 
 
-sources:
+### sources:
 
 [site 1](https://www.itfirms.co/best-voip-software/)
+
 [site 2](https://www.goodfirms.co/blog/the-10-best-free-and-open-source-voip-software)
+
 [site 3](https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/)
 
 ## Comparatif (non finalisé)
