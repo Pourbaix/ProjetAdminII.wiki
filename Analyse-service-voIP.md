@@ -26,14 +26,22 @@ En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
+## Explication de la VoIP:
 
-## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
+En effet, avant de partir à la recherche de solutions voIp il faut comprendre ce qu'est la VoIP.
 
+VoIP, abrégé de Voice over Internet Protocol, est un protocole permettant la transmission de voix sur des réseaux compatibles IP. Cette solution peut fonctionner aussi bien via internet que dans un réseaux intranet. 
+
+
+## Différentes solutions VoIP disponibles:
+- A. 
+
+
+sources:
+
+[site 1](https://www.itfirms.co/best-voip-software/)
+[site 2](https://www.goodfirms.co/blog/the-10-best-free-and-open-source-voip-software)
+[site 3](https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/)
 
 ## Comparatif (non finalisé)
 
