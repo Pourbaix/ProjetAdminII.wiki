@@ -54,6 +54,46 @@ Géré par le VPS “ ”, cette zone contient:
 
 - les machines des employés qui doivent pouvoir accéder aux services internes et à internet
 
+## Adressage IP:
+
+Nous avons définit un plan d'adressage assez simple pour nos trois subdivision (et donc nos trois VPS).
+
+### Plan d'adressage:
+
+![DiagramProtoIP drawio](https://user-images.githubusercontent.com/71372371/159157253-f72067a2-b523-4ae7-a88d-d44fcad929b0.png)
+
+### - VPS 1:
+
+Il contient tous les serveurs de la zone interne et s'est vu attribuer le réseaux 192.168.16.0/24.
+
+On y retrouve:
+- Le SOA interne => 192.168.16.1, qui écoute sur le port 53.
+- Le serveur de stockage de données => 192.168.16.2, qui écoute sur le port ?.
+- Le Résolveur => 192.168.16.3, qui écoute également sur le port 53.
+
+### - VPS 2:
+
+Il contient tous les zones internes de l'entreprise et s'est vu attribuer le réseaux 192.168.0.0/20.
+
+"_Pourquoi une division en /20 ?_" => car ce VPS contient des "sous-zones" que l'on peut adresser plus facilement grâce au /20.
+
+On y retrouve:
+- La zone de compta => 192.168.0.0/24
+- La zone de direction => 192.168.1.0/24
+- La zone du secrétaria => 192.168.2.0/24
+- La zone des commerciaux => 192.168.3.0/24
+- La zone des ateliers et du hangar => 192.168.4.0/24
+
+### - VPS 3:
+
+Il contient tous les serveurs de services accessibles depuis l'extérieur et s'est vu attribuer le réseaux 192.168.16.0/24.
+
+On y retrouve:
+- Le SOA externe => 192.168.17.1, qui écoute sur le port 53.
+- Le serveru Web => 192.168.17.2, qui écoute sur le port 443.
+- Le serveur VoIP => 192.168.17.3, qui écoute également sur le port 53.
+- Le serveur Mail => 192.168.17.4, qui écoute sur le port ?.
+
 
 
 
