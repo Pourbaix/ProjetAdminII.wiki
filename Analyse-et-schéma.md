@@ -32,7 +32,7 @@ Nous savons que certaines choses changeront entre notre réseau et celui du clie
 
 ### Zone de **services internes**: 
 
-Géré par le VPS 1, cette zone contient tous les services internes et qui ne doivent pas être exposé à internet. On y retrouve: 
+Géré par le **VPS 1**, cette zone contient tous les services internes et qui ne doivent pas être exposé à internet. On y retrouve: 
 
 - Le **serveur de données** de l’entreprise pour stocker les données des employés, 
 - Le serveur **SOA interne** qui sert au employés à résoudre les noms de domaines de l'entreprise,
@@ -40,19 +40,19 @@ Géré par le VPS 1, cette zone contient tous les services internes et qui ne do
 
 ### Zone de services externes (DMZ):
 
-Géré par le VPS 3, cette zone contient tous les services externes qui doivent être accessibles depuis internet pour les clients ou les employés.
+Géré par le **VPS 3**, cette zone contient tous les services externes qui doivent être accessibles depuis internet pour les clients ou les employés.
 Elle contient:
 
 - Un **SOA publique** (ou ***NameServer***) permettant à n'importe qui en dehors du réseau interne de résoudre le nom de domaine de l'entreprise,
 - Le **service de VoIP** qui autorisera des appels entrant et sortant pour les clients et les employés,
 - Un **serveur Web** accessible par les clients et qui hébergera le site de l'entreprise,
-- Un **serveur Mail** qui sera accessible de l'intérieur comme de l'extérieur par les employés de l'entreprise,
+- Un **serveur Mail** qui sera accessible de l'intérieur comme de l'extérieur par les employés de l'entreprise.
 
 ### Zone pour les pc de l’entreprise:
 
-Géré par le VPS 2, cette zone contient:
+Géré par le **VPS 2**, cette zone contient:
 
-- les machines des employés qui doivent pouvoir accéder aux services internes et à internet
+- les différentes zones (compta, secrétariat, direction, etc) qui contiennent elles-mêmes les machines des employés qui doivent pouvoir accéder aux services internes et à internet.
 
 ## Adressage IP:
 
