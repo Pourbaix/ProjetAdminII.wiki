@@ -24,7 +24,7 @@ Nous savons que certaines choses changeront entre notre réseau et celui du clie
 
 # Schéma du prototype :
 
-![DiagramProto drawio](https://user-images.githubusercontent.com/71372371/158600953-76905439-c2bd-4bc9-99ae-a822e729b8f8.png)
+![DiagramProto drawio](https://user-images.githubusercontent.com/71372371/159157664-f27c5b76-8521-45d7-a0e0-33d875b18a8e.png)
 
 # Explication du schéma :
 
