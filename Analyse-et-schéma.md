@@ -32,7 +32,7 @@ Nous savons que certaines choses changeront entre notre réseau et celui du clie
 
 ### Zone de **services internes**: 
 
-Géré par le VPS “ ”, cette zone contient tous les services internes et qui ne doivent pas être exposé à internet. On y retrouve: 
+Géré par le VPS 1, cette zone contient tous les services internes et qui ne doivent pas être exposé à internet. On y retrouve: 
 
 - Le **serveur de données** de l’entreprise pour stocker les données des employés, 
 - Le serveur **SOA interne** qui sert au employés à résoudre les noms de domaines de l'entreprise,
@@ -40,7 +40,7 @@ Géré par le VPS “ ”, cette zone contient tous les services internes et qui
 
 ### Zone de services externes (DMZ):
 
-Géré par le VPS “ ”, cette zone contient tous les services externes qui doivent être accessibles depuis internet pour les clients ou les employés.
+Géré par le VPS 3, cette zone contient tous les services externes qui doivent être accessibles depuis internet pour les clients ou les employés.
 Elle contient:
 
 - Un **SOA publique** (ou ***NameServer***) permettant à n'importe qui en dehors du réseau interne de résoudre le nom de domaine de l'entreprise,
@@ -50,7 +50,7 @@ Elle contient:
 
 ### Zone pour les pc de l’entreprise:
 
-Géré par le VPS “ ”, cette zone contient:
+Géré par le VPS 2, cette zone contient:
 
 - les machines des employés qui doivent pouvoir accéder aux services internes et à internet
 
@@ -94,6 +94,6 @@ On y retrouve:
 - Le serveur VoIP => 192.168.17.3, qui écoute également sur le port 53.
 - Le serveur Mail => 192.168.17.4, qui écoute sur le port ?.
 
-
+Chaque serveur ou zone listé sera en fait un conteneur docker contenant la config du service ou de la zone.
 
 
