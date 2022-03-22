@@ -89,8 +89,8 @@ On y retrouve:
 Il contient tous les serveurs de services accessibles depuis l'extérieur et s'est vu attribuer le réseaux 192.168.16.0/24.
 
 On y retrouve:
-- Le SOA externe => 192.168.17.1, qui écoute sur le port 53.
-- Le serveru Web => 192.168.17.2, qui écoute sur le port 443.
+- Le SOA externe => 192.168.17.1, qui écoute sur le port 53/udp.
+- Le serveru Web => 192.168.17.2, qui écoute sur le port 443/tcp.
 - Le serveur VoIP => 192.168.17.3, qui écoute également sur le port 53.
 - Le serveur Mail => 192.168.17.4, qui écoute sur le port ?.
 
