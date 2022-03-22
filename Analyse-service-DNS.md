@@ -24,6 +24,11 @@ c'est un serveur Dns gratuit qui tourne sur des environnement linux et macOS. il
 ## Choix, descriptif précis et justification de la solution
 Au vu de toutes les solutions présentées plus haut, Pour notre projet, nous avons décidé de travailler avec BIND 9 car en plus d'être gratuit, il dispose de toutes les fonctionnalités dont nous avons besoin (mise en cache, récursivité, autorité , DNSSEC) pour mettre en place le DNS. De plus il bénéficie d'une grande popularité, ce qui peut être un avantage en cas d'erreur de configuration et de monitoring
 
+## Description du serveur
+Le SOA EXTERNE : il écoutera sur le port 53 en udp. Et contiendra donc plusieurs Ressources records dont un de type NS pour le serveur responsable de la zone, un de type MX pour le serveur mail de la zone et bien évidemment des RR de types A pour les adresses ipv4 des serveurs autoritaires, mail, web et la voip .
+Son rôle étant de recevoir les requêtes d’un utilisateur externe au réseau, pour des raisons de sécurité nous l’avons placer dans une DMZ afin de limiter les dégâts en cas d’intrusion
+
+
 
 
 
