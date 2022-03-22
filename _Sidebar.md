@@ -1,7 +1,7 @@
 * [[Schéma WoodyToys]]
 
 # Service DNS
-* [[Analyse service A]]
+* [[Analyse service DNS]]
 * [[Etat des configurations du service A]]
 * [[Documentation du service A]]
 * [[Sécurisation du service A]]
