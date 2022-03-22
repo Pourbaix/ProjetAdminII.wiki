@@ -39,6 +39,7 @@ Son rôle étant de recevoir les requêtes d’un utilisateur externe au réseau
 1. demarrage du serveur
 
 ## schema reseaux
+![](https://user-images.githubusercontent.com/64273779/159507390-f7537867-6419-4005-b3af-4cf157938559.png)
 
 
 
