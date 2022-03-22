@@ -1,43 +1,37 @@
 # Besoins techniques
 
-Traduction du CdC en besoins techniques.  
+Le client a besoin d’assurer des communications d’une part entre les membre de l’entreprise et d’autres part entre les membres de l’entreprise et l’extérieur. pour cela nous mettrons donc sur place un serveur DNS externe qui se chargera de gérer les requêtes venant des utilisateurs externes a l'entreprise.
+étant donné que l'entreprise dispose d'un site Web. nous avons besoin qu'il soit accessible depuis l'extérieur. notre SOA EXTERNE contiendra donc des informations sur le serveur web sur lequel est hébergé le site web
+DE même l'entreprise souhaite assurer les communications par courriel entre les membres de l'entreprise et l'extérieur. pour cela, notre SOA contiendra également les informations sur le serveur mail public de l'entreprise.
 
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
 
 # Identification et comparaison des solutions possibles
+* BIND
+C’est un serveur DNS gratuit disponible, il dispose de toutes les fonctionnalités nécessaires tel que la récursivité (pour les requêtes vers Internet), l’autorité, la mise en cache pour de meilleures performances et une sécurité plus renforcée grace au DNSSEC. c'est également le serveur dns le plus utilisé au monde
 
-Par ex : 
+* UNBOUND
+Cet un serveur DNS gratuit disponible sous windows et linux. il qui agit principalement comme un résolveur récursif et il n'integre que partiellement la fonctionnalité faisant autorité
 
-## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
+* Microsoft DNS
+qui dispose de toutes les fonctionnalités de bind et bénéficie en plus d'une interface graphique. c'est un logiciel appartenant a Microsoft par conséquent il n'est donc pas gratuit et il est directement intégré a l'active directory
+
+* Dnsmasq
+c'est un serveur Dns gratuit qui tourne sur des environnement linux et macOS. il intègre donc l'aspect securit grâce au DNSSEC mais ne possede pas le mode récursif. a noter également qu'il intègre que partiellement la fonctionnalité faisant autorité et n'intègre pas du tout la fonctionnalité TSIG
 
 
-## Comparatif (non finalisé)
-
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
 
 
 ## Choix, descriptif précis et justification de la solution
+Au vu de toutes les solutions présentées plus haut, Pour notre projet, nous avons décidé de travailler avec BIND 9 car en plus d'être gratuit, il dispose de toutes les fonctionnalités dont nous avons besoin (mise en cache, récursivité, autorité , DNSSEC) pour mettre en place le DNS. De plus il bénéficie d'une grande popularité, ce qui peut être un avantage en cas d'erreur de configuration et de monitoring
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+
 
 
 ## Eléments de configuration
+1. installation de bind
+1. modification du fichier de configuration comme serveur autoritaire
+1. mise en place du fichier de zone
+1. demarrage du serveur
 
-Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
 
