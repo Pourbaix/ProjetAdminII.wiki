@@ -38,5 +38,8 @@ Son rôle étant de recevoir les requêtes d’un utilisateur externe au réseau
 1. mise en place du fichier de zone
 1. demarrage du serveur
 
+## schema reseaux
+
+
 
 
