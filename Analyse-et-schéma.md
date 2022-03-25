@@ -24,7 +24,9 @@ Nous savons que certaines choses changeront entre notre réseau et celui du clie
 
 # Schéma du prototype :
 
-![DiagramProto drawio](https://user-images.githubusercontent.com/71372371/159157664-f27c5b76-8521-45d7-a0e0-33d875b18a8e.png)
+
+![DiagramProto drawio](https://user-images.githubusercontent.com/71372371/160089983-a6f9598e-7335-460e-974c-ea87e4ac449e.png)
+
 
 # Explication du schéma :
 
@@ -93,6 +95,8 @@ On y retrouve:
 - Le serveru Web => 192.168.17.2, qui écoute sur le port 443/TCP .
 - Le serveur VoIP => 192.168.17.3, qui écoute également sur le port 5060 avec TCP et UDP.
 - Le serveur Mail => 192.168.17.4, qui écoute sur le port 25/TCP pour smtp et potentiellement 143/TCP pour IMAP.
+
+/!\ Chaque VPS à son port 22 d'ouvert car on s'y connecte en SSH.
 
 Chaque serveur ou zone listé sera en fait un conteneur docker contenant la config du service ou de la zone.
 
