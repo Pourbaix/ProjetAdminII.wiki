@@ -67,9 +67,9 @@ Nous avons définit un plan d'adressage assez simple pour nos trois subdivision 
 Il contient tous les serveurs de la zone interne et s'est vu attribuer le réseaux 192.168.16.0/24.
 
 On y retrouve:
-- Le SOA interne => 192.168.16.1, qui écoute sur le port 53.
+- Le SOA interne => 192.168.16.1, qui écoute sur le port 53 TCP et UDP.
 - Le serveur de stockage de données => 192.168.16.2, qui écoute sur le port ?.
-- Le Résolveur => 192.168.16.3, qui écoute également sur le port 53.
+- Le Résolveur => 192.168.16.3, qui écoute également sur le port 53 TCP et UDP.
 
 ### - VPS 2:
 
@@ -89,10 +89,10 @@ On y retrouve:
 Il contient tous les serveurs de services accessibles depuis l'extérieur et s'est vu attribuer le réseaux 192.168.16.0/24.
 
 On y retrouve:
-- Le SOA externe => 192.168.17.1, qui écoute sur le port 53/udp.
-- Le serveru Web => 192.168.17.2, qui écoute sur le port 443/tcp.
-- Le serveur VoIP => 192.168.17.3, qui écoute également sur le port 53.
-- Le serveur Mail => 192.168.17.4, qui écoute sur le port ?.
+- Le SOA externe => 192.168.17.1, qui écoute sur le port 53/UDP.
+- Le serveru Web => 192.168.17.2, qui écoute sur le port 443/TCP .
+- Le serveur VoIP => 192.168.17.3, qui écoute également sur le port 5060 avec TCP et UDP.
+- Le serveur Mail => 192.168.17.4, qui écoute sur le port 25/TCP pour smtp et potentiellement 143/TCP pour IMAP.
 
 Chaque serveur ou zone listé sera en fait un conteneur docker contenant la config du service ou de la zone.
 
