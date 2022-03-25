@@ -75,7 +75,7 @@ On y retrouve:
 
 Il contient tous les zones internes de l'entreprise et s'est vu attribuer le réseaux 192.168.0.0/20.
 
-"_Pourquoi une division en /20 ?_" => car ce VPS contient des "sous-zones" que l'on peut adresser plus facilement grâce au /20.
+"_Pourquoi une division en /20 ?_" => car ce VPS contient des "sous-zones" que l'on peut adresser plus facilement grâce au /20. Cela permet également d'envisager un agrandissement si nécessaire.
 
 On y retrouve:
 - La zone de compta => 192.168.0.0/24
