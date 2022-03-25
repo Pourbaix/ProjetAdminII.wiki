@@ -62,7 +62,9 @@ Nous avons définit un plan d'adressage assez simple pour nos trois subdivision 
 
 ### Plan d'adressage:
 
-![DiagramProtoIP drawio](https://user-images.githubusercontent.com/71372371/159157253-f72067a2-b523-4ae7-a88d-d44fcad929b0.png)
+
+![DiagramProtoIP drawio](https://user-images.githubusercontent.com/71372371/160097044-95bb306d-6b46-426d-99ea-cc4654e8b7cb.png)
+
 
 ### - VPS 1:
 
