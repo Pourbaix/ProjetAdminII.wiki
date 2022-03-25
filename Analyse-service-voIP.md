@@ -34,7 +34,13 @@ VoIP, abrégé de Voice over Internet Protocol, est un protocole permettant la t
 
 
 ## Différentes solutions VoIP disponibles:
-- A. 
+
+Voici les technologies trouvées après quelques recherches: 
+
+- A. Asterisk
+- B. Sipxcom
+- C. Linphone
+- D. Jisti
 
 
 ### sources:
@@ -47,12 +53,13 @@ VoIP, abrégé de Voice over Internet Protocol, est un protocole permettant la t
 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
+
+| Solution |Prix par an  	|Taille	|  Backup 	|  Points Positifs - Négatifs	|
 |---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
+| Asterisk     |   	|   	|   	|   + Designé à la base pour Linux	|
+| Sipxcom 	|   	|   	|   	|   	|
+| Linphone 	|   	|   	|   	|   	|
+| Jisti 	|   	|   	|   	|   	|
 
 
 ## Choix, descriptif précis et justification de la solution
