@@ -46,10 +46,20 @@ Pour notre client la VoIp présente donc de nombreux avantages comparé à un sy
 Voici les technologies trouvées après quelques recherches: 
 
 ### - A. Asterisk:
-Asterisk est un logiciel PABX (Autocommutateur téléphonique privé) créé en 1999 par Mark Spencer. Ce logiciel est très utilisé dans les entreprises 
-### - B. Sipxcom:
+
+Asterisk est un logiciel PABX (Autocommutateur téléphonique privé) créé en 1999 par Mark Spencer. Ce logiciel est très utilisé dans les entreprises ou les call-centers,  et est à la base de nombreux autres logiciels de communication. Il offre une grande variété de possbilité avec des caractéristiques avantageuses pour notre client comme la possibilité de bloquer des appels et/ou de les forwarder (pour le secrétaria), mettre en place des musique d'attente, etc. En bref une solution très intéressante pour notre client.
+
+### - B. SipXcom:
+
+SipXcom est un logiciel VoIp très apprécié par les entreprises dû principalement à son routage SIP intégré au système de communication. Il fu fondé en 2003, par l'entreprise SipXecs. Son disign est assez différent de celui d'Asterisk et possède une interface plus "user friendly". La ou Asterisk est un véritable touche-à-tout, SipXcom se concentre sur les points clé de la téléphonie par Ip.
+
 ### - C. Linphone:
+
+Linphone est un programme open-source de VoIP qui se spécialise dans la messagerie instantanée et dans les appels voix/vidéo par VoIP. Une de ses principales caractéristiques est qu'il peut simplement être utilisé dans un navigateur. Il propose également une transmition audio et vidéo haute qualitée, une intégration au applications mobiles avec un système de notifications, etc.
+
 ### - D. Jisti:
+
+
 
 
 ### sources:
