@@ -26,21 +26,30 @@ En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins
 
 # Identification et comparaison des solutions possibles
 
-## Explication de la VoIP:
+## Explication de la VoIP et avantages:
 
-En effet, avant de partir à la recherche de solutions voIp il faut comprendre ce qu'est la VoIP.
+En effet, avant de partir à la recherche de solutions voIp il faut comprendre ce qu'est la VoIP et qu'elle sont ses avantages comparé à la téléphonie classique.
 
 VoIP, abrégé de Voice over Internet Protocol, est un protocole permettant la transmission de voix sur des réseaux compatibles IP. Cette solution peut fonctionner aussi bien via internet que dans un réseaux intranet. 
 
+### Comparaison VoIP vs Téléphonie classique:
+
+| Technologie | Coûts de mise en place | Coûts de maintenance|  Type de données transmises 	|  Scalabilité	| Utilisation | Prix |
+|---   |---	|---	|---	|---	|--- |--- |
+| **VoIP** |   Faible	|   Bas	|   Données vidéos ou autre type de multimédias	|  Assez simple à mettre à l'échelle  | Ne peut pas être  utilisé sans connection internet| Permet de passer des appels gratuits à l'internationnal via internet |
+| **Téléphonie calssique** |   Haut	|   Haut	|   seulement la voix	|  Demande plus d'agrent pour agrandir	| Peut être utilisé sans connection internet | Pas d'appels gratuits permits |
+
+Pour notre client la VoIp présente donc de nombreux avantages comparé à un système de téléphonie classique.
 
 ## Différentes solutions VoIP disponibles:
 
 Voici les technologies trouvées après quelques recherches: 
 
-- A. Asterisk
-- B. Sipxcom
-- C. Linphone
-- D. Jisti
+### - A. Asterisk:
+Asterisk est un logiciel PABX (Autocommutateur téléphonique privé) créé en 1999 par Mark Spencer. Ce logiciel est très utilisé dans les entreprises 
+### - B. Sipxcom:
+### - C. Linphone:
+### - D. Jisti:
 
 
 ### sources:
