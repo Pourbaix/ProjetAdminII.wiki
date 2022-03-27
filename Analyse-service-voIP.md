@@ -37,7 +37,7 @@ VoIP, abrégé de Voice over Internet Protocol, est un protocole permettant la t
 | Technologie | Coûts de mise en place | Coûts de maintenance|  Type de données transmises 	|  Scalabilité	| Utilisation | Prix |
 |---   |---	|---	|---	|---	|--- |--- |
 | **VoIP** |   Faible	|   Bas	|   Données vidéos ou autre type de multimédias	|  Assez simple à mettre à l'échelle  | Ne peut pas être  utilisé sans connection internet| Permet de passer des appels gratuits à l'internationnal via internet |
-| **Téléphonie calssique** |   Haut	|   Haut	|   seulement la voix	|  Demande plus d'agrent pour agrandir	| Peut être utilisé sans connection internet | Pas d'appels gratuits permits |
+| **Téléphonie calssique** |   Haut	|   Haut	|   Seulement la voix	|  Demande plus d'agrent pour agrandir	| Peut être utilisé sans connection internet | Pas d'appels gratuits permits |
 
 Pour notre client la VoIp présente donc de nombreux avantages comparé à un système de téléphonie classique.
 
