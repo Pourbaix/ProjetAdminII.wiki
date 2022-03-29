@@ -39,9 +39,9 @@ Son rôle étant de recevoir les requêtes d’un utilisateur externe au réseau
 
 
 ## sources utilisées:
-* https://doc.ubuntu-fr.org/bind9
-* https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
-* https://serverspace.io/support/help/configure-bind9-dns-server-on-ubuntu/
+* [Point 1 de la biblio]
+* [Point 2 de la biblio]
+* [Point 3 de la biblio]
 
 
 
