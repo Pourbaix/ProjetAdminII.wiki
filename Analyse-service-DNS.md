@@ -39,9 +39,9 @@ Son rôle étant de recevoir les requêtes d’un utilisateur externe au réseau
 
 
 ## sources utilisées:
-* [Point 1 de la biblio]
-* [Point 2 de la biblio]
-* [Point 3 de la biblio]
+* [Point 1 de la biblio](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie)
+* [Point 2 de la biblio](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie)
+* [Point 3 de la biblio](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie)
 
 
 
