@@ -73,25 +73,27 @@ Linphone est un programme open-source de VoIP qui se spécialise dans la message
 ## Comparatif (non finalisé)
 
 
-| Solution |Prix par an  	|Taille	|  Backup 	|  Points Positifs - Négatifs	|
-|---   |---	|---	|---	|---	|
-| Asterisk     |   	|   	|   	|   + Designé à la base pour Linux	|
-| Sipxcom 	|   	|   	|   	|   	|
-| Linphone 	|   	|   	|   	|   	|
-| Jisti 	|   	|   	|   	|   	|
+| Solution | Transmition d'appels (Call Forwarding)| Open-source | Documentation | Boite vocale | Points Positifs - Négatifs |
+|---   |---	|---	|---	|---	|--- |
+| Asterisk     |   Oui	|  Oui	|   Bien documenté (grosse communauté)	| |   + Designé à la base pour Linux	|
+| Sipxcom 	|   	|   	|   	|   	| | 
+| Linphone 	|   	|   	|   	|   	| |
+| Jisti 	|   	|   	|   	|   	| |
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+Suite à notre analyse nous choisissons Asterisk car c'est la solution la plus complête et la mieux documentée, ce qui va nous facilité la tâche de l'implémentation tout en gardant un service qui répond au besoins du client.
 
 
 ## Eléments de configuration
 
-Pour installer la solution, voici les étapes qu'il faudra suivre : 
-
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
+1 - [Installer Asterisk sur le VPS](https://computingforgeeks.com/how-to-install-asterisk-pbx-on-ubuntu/)
+2 - Comprendre la structure des fichiers de configuration 
+3 - Configurer les éléments suivants:
+- Les appels des membres de l'entreprise vers le directeur sont redirigés vers la secrétaire
+- La secrétaire peut rediriger les appels vers le directeur
+- Les appels de l'extérieur sont automatiquement redirigés vers la secrétaire
+- Chaque département peut communiquer avec les autres 
+- Chaque poste possède un URL SIP
+- Chaque employé possède une boîte vocale
