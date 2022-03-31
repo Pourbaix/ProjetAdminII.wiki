@@ -76,10 +76,10 @@ Linphone est un programme open-source de VoIP qui se spécialise dans la message
 
 | Solution | Transmition d'appels (Call Forwarding)| Open-source | Documentation | Boite vocale | Call Parking (faire patienter) | Points Positifs - Négatifs|
 |---   |---	|---	|---	|---	|--- |--- |
-| Asterisk |  Oui | Oui |  Bien documenté (grosse communauté)	| Oui |  Ou| + Designé à la base pour Linux, très complet si jamais notre client veut ajouter une fonctionnalitée |
-| Sipxcom 	|   	|   	|   	|   	| | |
-| Linphone 	|   	|   	|   	|   	| | |
-| Jisti 	|   	|   	|   	|   	| | |
+| Asterisk |  Oui | Oui |  Bien documenté (grosse communauté)	| Oui |  Ou| + Designé à la base pour Linux, extrêmement complet si jamais notre client veut ajouter des fonctionnalités -Interface un peu archaïque avec beaucoup d'informations |
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
 
 
 ## Choix, descriptif précis et justification de la solution
