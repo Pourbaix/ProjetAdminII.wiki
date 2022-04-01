@@ -94,3 +94,5 @@ Suite à notre analyse nous choisissons Asterisk car c'est la solution la plus c
 - Chaque département peut communiquer avec les autres 
 - Chaque poste possède un URL SIP
 - Chaque employé possède une boîte vocale
+
+## Adressage téléphonique
