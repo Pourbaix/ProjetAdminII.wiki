@@ -73,8 +73,8 @@ Créé en mai 2006, il est basé sur Asterisk et est complêtement gratuit. Il p
 | Solution | Transmition d'appels (Call Forwarding)| Open-source | Documentation | Boite vocale | Call Parking (faire patienter) | Points Positifs - Négatifs|
 |---   |---	|---	|---	|---	|--- |--- |
 | Asterisk |  Oui | Oui |  Bien documenté (grosse communauté)	| Oui |  Ou| + Designé à la base pour Linux, extrêmement complet si jamais notre client veut ajouter des fonctionnalités -Interface un peu archaïque avec beaucoup d'informations |
-| SIPfoundry | | | | | | |
-| Elastix | | | | | | |
+| SIPfoundry | Oui | Oui | Moyen | Oui | Oui | -Complêtement gratuit, plusieurs solutions disponibles, assez complet |
+| Elastix | Oui | Oui | Moyen | Oui | Non | +Offre une solution toute en un (mail + voIp + fax etc) -Moins complet que les deux autres|
 
 
 
