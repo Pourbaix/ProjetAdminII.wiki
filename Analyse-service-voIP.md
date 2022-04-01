@@ -64,6 +64,8 @@ Créé en mai 2006, il est basé sur Asterisk et est complêtement gratuit. Il p
 
 [10 Best Free Open Source PBX Software Solutions](https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/) - 23 septembre 2016 par Matt Grech
 
+[Compare the Top 10 Best Open Source PBX Software of 2022](https://www.voipreview.org/business-voip/best-open-source-pbx-software) - 2022 par ?
+
 ## Comparatif (non finalisé)
 
 ### Dans se comparatif nous avons mis en avant les besoins du client par rapport à la VoIP et nous avons également mis en avant la possibilité de faire passienter un appelant car si le directeur est occupé, il est b on de pouvoir faire passienter la paersonne souhaitant le contacter
@@ -71,8 +73,8 @@ Créé en mai 2006, il est basé sur Asterisk et est complêtement gratuit. Il p
 | Solution | Transmition d'appels (Call Forwarding)| Open-source | Documentation | Boite vocale | Call Parking (faire patienter) | Points Positifs - Négatifs|
 |---   |---	|---	|---	|---	|--- |--- |
 | Asterisk |  Oui | Oui |  Bien documenté (grosse communauté)	| Oui |  Ou| + Designé à la base pour Linux, extrêmement complet si jamais notre client veut ajouter des fonctionnalités -Interface un peu archaïque avec beaucoup d'informations |
-| | | | | | | |
-| | | | | | | |
+| SIPfoundry | | | | | | |
+| Elastix | | | | | | |
 
 
 
