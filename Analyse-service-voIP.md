@@ -10,7 +10,7 @@ En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins
 
 - Tous les appels entrant doivent passer par le secrétaria.
 
-### Voici la liste exhaustive des postes VoIP disponibles:
+### Voici une liste exhaustive des postes VoIP disponibles:
 
 1. Un poste pour les ouvriers (dans le hangar et dans leur atelier), qui leurs permettent de joindre les autres département de l'entreprise (en interne).
 
@@ -73,26 +73,27 @@ Créé en mai 2006, il est basé sur Asterisk et est complêtement gratuit. Il p
 | Solution | Transmition d'appels (Call Forwarding)| Open-source | Documentation | Boite vocale | Call Parking (faire patienter) | Points Positifs - Négatifs|
 |---   |---	|---	|---	|---	|--- |--- |
 | Asterisk |  Oui | Oui |  Bien documenté (grosse communauté)	| Oui |  Ou| + Designé à la base pour Linux, extrêmement complet si jamais notre client veut ajouter des fonctionnalités -Interface un peu archaïque avec beaucoup d'informations |
-| SIPfoundry | Oui | Oui | Moyen | Oui | Oui | -Complêtement gratuit, plusieurs solutions disponibles, assez complet |
+| SIPfoundry | Oui | Oui | Moyen | Oui | Oui | +Complêtement gratuit, plusieurs solutions disponibles, assez complet |
 | Elastix | Oui | Oui | Moyen | Oui | Non | +Offre une solution toute en un (mail + voIp + fax etc) -Moins complet que les deux autres|
 
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à notre analyse nous choisissons Asterisk car c'est la solution la plus complête et la mieux documentée, ce qui va nous facilité la tâche de l'implémentation tout en gardant un service qui répond au besoins du client.
+Suite à notre analyse nous choisissons Asterisk, car cette solution répond parfaitement au besoins du client. De plus il nous sera plutôt facile de l'implémenter car c'est la solution la plus complête et la mieux documentée. Sa communauté étant très imposante, il ne sera pas très dure de trouver une solution face à n'importe quel problème.
 
 
 ## Eléments de configuration
 
-1 - [Installer Asterisk sur le VPS](https://computingforgeeks.com/how-to-install-asterisk-pbx-on-ubuntu/)
-2 - Comprendre la structure des fichiers de configuration 
-3 - Configurer les éléments suivants:
-- Les appels des membres de l'entreprise vers le directeur sont redirigés vers la secrétaire
-- La secrétaire peut rediriger les appels vers le directeur
-- Les appels de l'extérieur sont automatiquement redirigés vers la secrétaire
-- Chaque département peut communiquer avec les autres 
-- Chaque poste possède un URL SIP
-- Chaque employé possède une boîte vocale
+- [ ] [Installer Asterisk sur le VPS](https://computingforgeeks.com/how-to-install-asterisk-pbx-on-ubuntu/),
+- [ ] Comprendre la structure des fichiers de configuration,
+- [ ] Configurer les éléments suivants:
+- [ ] Les appels des membres de l'entreprise vers le directeur sont redirigés vers la secrétaire,
+- [ ] La secrétaire peut rediriger les appels vers le directeur,
+- [ ] Les appels de l'extérieur sont automatiquement redirigés vers la secrétaire,
+- [ ] Chaque département peut communiquer avec les autres ,
+- [ ] Chaque poste possède un URL SIP,
+- [ ] Chaque employé possède une boîte vocale.
+
 
 ## Adressage téléphonique
