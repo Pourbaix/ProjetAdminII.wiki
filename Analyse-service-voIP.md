@@ -96,4 +96,10 @@ Suite à notre analyse nous choisissons Asterisk, car cette solution répond par
 - [ ] Chaque employé possède une boîte vocale.
 
 
-## Adressage téléphonique
+## Plan d'adressage téléphonique:
+
+|SECTION|NUMERO|
+|---- |---- |
+|||
+|||
+|||
