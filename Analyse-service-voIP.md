@@ -100,6 +100,11 @@ Suite à notre analyse nous choisissons Asterisk, car cette solution répond par
 
 |SECTION|NUMERO|
 |---- |---- |
-|||
-|||
-|||
+|Hangar|100|
+|Atelier|101|
+|Compta global|200|
+|Compta 1|201|
+|Compta 2|202|
+|Commerciaux|300|
+|Secrétaria|400|
+|Direction|500|
