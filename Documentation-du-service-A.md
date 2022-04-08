@@ -121,14 +121,14 @@ Il existe plusieurs façons de trouver et résoudre des problèmes de fonctionne
 ### Depuis l'extérieur du serveur:
 
 - Utiliser la commande ["dig"](https://phoenixnap.com/kb/linux-dig-command-examples) pour tester des requêtes vers le dns et voir si tout les Ressources Records sont opérationnels.
-- Utiliser la commande [ping"](https://www.wikihow.com/Ping-in-Linux) pour tester l'adressage Ip sur le serveur DNS (couche 1 et 2)
+- Utiliser la commande ["ping"](https://www.wikihow.com/Ping-in-Linux) pour tester l'adressage Ip sur le serveur DNS (couche 1 et 2)
 
 
 ### Depuis l'intérieur du serveur:
 
-- Examiner les logs se trouvant dans "/var/log" pour identifier un problème potentiel 
-- Utiliser la commande "ps -A" pour vérifier que le processus nommé "named" tourne bien sur le serveur
-- Utiliser la commande "netstat -nltpu" pour vérifier que le processus écoute bien sur le port 45 udp 
+- Examiner les logs se trouvant dans "/var/log/bind" pour identifier un problème potentiel 
+- Utiliser la commande ["ps -A"](https://www.geeksforgeeks.org/ps-command-in-linux-with-examples/) pour vérifier que le processus nommé "named" tourne bien sur le serveur
+- Utiliser la commande ["netstat -nltpu"](https://www.howtogeek.com/513003/how-to-use-netstat-on-linux/) pour vérifier que le processus écoute bien sur le port 45 udp 
 
 ## Erreurs fréquentes
 
