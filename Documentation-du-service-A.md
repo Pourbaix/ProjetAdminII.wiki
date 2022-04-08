@@ -4,8 +4,95 @@ Les fichiers de configuration du service DNS se trouvent [ici](https://github.co
 
 Ils ont organisés de la manière suivante : 
 
-- Le fichier [l2-5.ephec-ti.be](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/l2-5.ephec-ti.be) qui représente la zone de l'entreprise avec toutes les adresses des machines accessibles depuis l'extérieur.
+- Le fichier [l2-5.ephec-ti.be](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/l2-5.ephec-ti.be) qui représente la zone externe de l'entreprise avec les différents Ressource Records disponibles.
 - Le fichier [named.conf](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/named.conf) qui est le fichier de configuration du SOA et qui lui donne ses directives.
+
+## named.conf
+
+### Configuration principale du SOA dans ```  option {}; ``` 
+
+``` 
+	directory "/etc/bind";
+
+	listen-on { any; };
+	listen-on-v6 { none; };
+
+	allow-query { any; }; // On autorise n'importe quelle machine à faire une requête vers notre SOA.
+
+	allow-transfer {
+		none;
+	};
+
+	pid-file "/var/run/named/named.pid"; // Cette ligne précise le fichier dans lequel l'id du processus bind sera stocké.
+
+	allow-recursion { none; }; // On accepte pas les requêtes récursives
+	recursion no;
+``` 
+
+### Configuration des zones du SOA 
+
+Plus loin dans le fichier vient la configuration des zones. Ces zones sont en fait les différentes parties de l'entreprise, 
+
+c'est à dire:
+
+- Une première zone pour les services internes
+
+``` 
+zone "intranet.ephec-ti.be"{
+        type master;
+        file "/etc/bind/intranet.ephec-ti.be";
+};
+``` 
+
+- Une deuxième zone pour les services DMZ qui sont dit "externe"
+
+``` 
+zone "0.168.192.in-addr.arpa" IN {
+        type master;
+        file "/etc/bind/0.168.192.in-addr.arpa";
+};
+
+``` 
+
+## Fichier de zone "l2-5.ephec-ti.be"
+
+### Ce fichier peut être découpé en deux parties:
+
+### - Configuration de la zone globale à proprement dit (l2-5.ephec-ti.be):
+
+``` 
+
+$TTL  604800
+@        IN    SOA     ns.l2-5.ephec-ti.be. kouetcheu.ephec.be (
+                                  2021060809         ; Serial
+                                  43200      ; Refresh
+                                  7100      ; Retry
+                                  2419200     ; Expire
+                                  86300 )    ; Negative Cache TTL
+;
+``` 
+
+### - Configuration des autres services atteignables depuis internet:
+
+``` 
+@           IN     NS      ns.l2-5.ephec-ti.be.
+@           IN     MX      10 mail
+;
+
+ns          IN      A       176.96.231.186
+b2b         IN      A       176.96.231.186
+www         IN      A       176.96.231.186
+mail        IN      A       176.96.231.186
+sip         IN      A       176.96.231.186
+_sip._udp.l2-5.ephec-ti.be. 86400	SRV	0	0	5060	sip
+_sip._tcp.l2-5.ephec-ti.be. 86400	SRV     0	0	5060	sip
+;
+
+smtp        IN      CNAME    mail
+imap        IN      CNAME    mail
+
+;
+``` 
 
 # Maintenance
 
@@ -29,11 +116,19 @@ Ils ont organisés de la manière suivante :
 
 ## Procédures et collecte d'information
 
-En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
+Il existe plusieurs façons de trouver et résoudre des problèmes de fonctionnement: 
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+### Depuis l'extérieur du serveur:
+
+- Utiliser la commande ["dig"](https://phoenixnap.com/kb/linux-dig-command-examples) pour tester des requêtes vers le dns et voir si tout les Ressources Records sont opérationnels.
+- Utiliser la commande [ping"](https://www.wikihow.com/Ping-in-Linux) pour tester l'adressage Ip sur le serveur DNS (couche 1 et 2)
+
+
+### Depuis l'intérieur du serveur:
+
+- Examiner les logs se trouvant dans "/var/log" pour identifier un problème potentiel 
+- Utiliser la commande "ps -A" pour vérifier que le processus nommé "named" tourne bien sur le serveur
+- Utiliser la commande "netstat -nltpu" pour vérifier que le processus écoute bien sur le port 45 udp 
 
 ## Erreurs fréquentes
 
