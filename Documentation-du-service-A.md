@@ -74,6 +74,8 @@ $TTL  604800
 
 ### - Configuration des autres services atteignables depuis internet:
 
+On remarque que chaque service possède une ligne qui lui est dédié dans la configuration. Ces lignes sont appellés Ressource Records et indique pour chaque type de requête (NS, MX, A, AAA, etc) à quelle serveur correspond chaque adresse.
+
 ``` 
 @           IN     NS      ns.l2-5.ephec-ti.be.
 @           IN     MX      10 mail
@@ -132,9 +134,9 @@ Il existe plusieurs façons de trouver et résoudre des problèmes de fonctionne
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
+- Erreur de syntax dans les fichiers de configuration: il faut veiller à bien indenter le code, à bien fermer chaque accolade et ne pas oublier de ";".
+- Erreur sur l'attribution du port pour le service DNS
+- 
 
 
 
