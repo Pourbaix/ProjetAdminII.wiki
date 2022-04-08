@@ -31,27 +31,16 @@ Ils ont organisés de la manière suivante :
 
 ### Configuration des zones du SOA 
 
-Plus loin dans le fichier vient la configuration des zones. Ces zones sont en fait les différentes parties de l'entreprise, 
+Plus loin dans le fichier vient la configuration de la zone de notre entreprise,
 
 c'est à dire:
 
-- Une première zone pour les services internes
-
 ``` 
-zone "intranet.ephec-ti.be"{
-        type master;
-        file "/etc/bind/intranet.ephec-ti.be";
+#Zone locale
+zone "l2-5.ephec-ti.be" {
+    type master;
+    file "/etc/bind/l2-5.ephec-ti.be";
 };
-``` 
-
-- Une deuxième zone pour les services DMZ qui sont dit "externe"
-
-``` 
-zone "0.168.192.in-addr.arpa" IN {
-        type master;
-        file "/etc/bind/0.168.192.in-addr.arpa";
-};
-
 ``` 
 
 ## Fichier de zone "l2-5.ephec-ti.be"
@@ -59,6 +48,8 @@ zone "0.168.192.in-addr.arpa" IN {
 ### Ce fichier peut être découpé en deux parties:
 
 ### - Configuration de la zone globale à proprement dit (l2-5.ephec-ti.be):
+
+On peut y paramètrer la durée pour laquelle cette information sera valable, ici 2419200. 
 
 ``` 
 
