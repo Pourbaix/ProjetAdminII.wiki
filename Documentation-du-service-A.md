@@ -121,7 +121,11 @@ named -g
 
 Si il arrive, pour diverse raisons, qu'un serveur change d'adresse ip, il faut suivre une certaine procédure pour que le DNS continue de fonctionner correctement.
 
-Les modifications devrons s'effectuer dans le fichier de la zone dans laquelle vous ajouter un serveur (par exemple la zone externe de l'entreprise).
+
+
+## Procédure à suivre en cas d'ajout d'un nouveau serveur dans la zone externe de l'entreprise :
+
+Les modifications devrons s'effectuer dans le fichier de la zone dans laquelle vous ajouter le serveur (par exemple la zone externe de l'entreprise).
 
 Imaginons que notre fichier de configuration contient les informations suivantes:
 
@@ -145,14 +149,12 @@ Si on veut ajouter un serveur web par example, on devra ajouter une ligne de cet
 www         IN      A       192.168.0.4
 ``` 
 
-- La première partie indique le nom du serveur dans la résolution de nom. 
+- La première partie **indique le nom du serveur** dans la résolution de nom. 
 - La seconde partie (IN    A), indique que cette Ressource Record précise une adresse IP. En effet il existe [plusieurs types de RessourceRecords](http://www-inf.int-evry.fr/~hennequi/CoursDNS/NOTES-COURS_eng/rr.html).
+- La dernière partie **indique l'adresse IP du serveur** qui sera transmise lors d'une requête DNS envers ce dernier.
 
 
-## Procédure à suivre en cas d'ajout d'un nouveau serveur dans la zone externe de l'entreprise :
-
-<Liste des commandes avec explication de chaque étape>
-
+Une fois les changements effectué, il faut redémarer le service DNS comme précisé au [point sur la mise à jour]()
 # Troubleshooting
 
 ## Procédures et collecte d'information
