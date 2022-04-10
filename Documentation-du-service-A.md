@@ -89,19 +89,67 @@ imap        IN      CNAME    mail
 
 # Maintenance
 
-## Procédure pour mettre à jour le(s) logiciel(s) serveur
+## Procédure pour mettre à jour le logiciel serveur :
 
-<Liste des commandes avec explication de chaque étape>
+Il se peut que vous vouliez mettre à jour BIND pour obtenir des nouvelles fonctionnalités ou résoudre des bugs.
 
-## Procédure en cas d'ajout d'un nouvel utilisateur
+- Tout d'abord, pour savoir dans quelle version de BIND vous vous trouvé actuellement, il faut entrer la commande
+`named -v` (pour "named -version") sur le serveur.
 
-<Liste des commandes avec explication de chaque étape>
+``` 
+# named -v
 
-## Procédure en cas de départ d'un employé
+BIND 9.11.3-1ubuntu1.17-Ubuntu (Extended Support Version) <id:a375815>
+``` 
+Un résultat comme celui-ci devrait s'afficher.
 
-<Liste des commandes avec explication de chaque étape>
+Si vous constater que la version est inférieur à la dernière version du logiciel et que vous souhaiter le mettre à jour, il faudra alors éxécuter la commande `apt update bind` qui va mettre à jour le logiciel.
 
-## Procédure en cas d'ajout d'une nouvelle page web
+- Premièrement exécutez la commande `sudo apt-get update` pour mettre à jour les packets de ubuntu.
+- Ensuite, il faut éxecuter la commande de mise à jour de la version de BIND à proprement dite, c'est à dire `sudo apt-get upgrade`.
+- Derinièrement pour être sûr d'installer la dernière version, effectuez la commande `sudo apt-get install bind9 bind9-doc dnsutils`.
+
+Une fois BIND mis à jour, il faut relancer le processus du DNS, car la mise à jour de BIND arrête automatiquement les processus liés.
+Pour ce faire, rien de plus simple, il suffit d'effectuer cette commande:
+``` 
+named -g 
+``` 
+**Voilà votre serveur DNS mis à jour !** 👍 
+
+
+## Procédure à suivre en cas de modification d'adresse ip pour un serveur dans la zone externe de l'entreprise :
+
+Si il arrive, pour diverse raisons, qu'un serveur change d'adresse ip, il faut suivre une certaine procédure pour que le DNS continue de fonctionner correctement.
+
+Les modifications devrons s'effectuer dans le fichier de la zone dans laquelle vous ajouter un serveur (par exemple la zone externe de l'entreprise).
+
+Imaginons que notre fichier de configuration contient les informations suivantes:
+
+``` 
+@           IN     NS      ns.l2-5.ephec-ti.be.
+@           IN     MX      10 mail
+;
+ns          IN      A       192.168.0.1
+b2b         IN      A       192.168.0.2
+mail        IN      A       192.168.0.3
+
+smtp        IN      CNAME    mail
+imap        IN      CNAME    mail
+
+;
+``` 
+
+Si on veut ajouter un serveur web par example, on devra ajouter une ligne de cette forme:
+
+``` 
+www         IN      A       192.168.0.4
+``` 
+
+- La première partie indique le nom du serveur dans la résolution de nom. 
+- La seconde partie (IN    A), indique que cette Ressource Record précise une adresse IP. En effet il existe [plusieurs types de RessourceRecords](http://www-inf.int-evry.fr/~hennequi/CoursDNS/NOTES-COURS_eng/rr.html).
+
+
+## Procédure à suivre en cas d'ajout d'un nouveau serveur dans la zone externe de l'entreprise :
 
 <Liste des commandes avec explication de chaque étape>
 
