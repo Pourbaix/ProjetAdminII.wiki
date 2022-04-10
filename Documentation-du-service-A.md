@@ -154,7 +154,7 @@ www         IN      A       192.168.0.4
 - La dernière partie **indique l'adresse IP du serveur** qui sera transmise lors d'une requête DNS envers ce dernier.
 
 
-Une fois les changements effectué, il faut redémarer le service DNS comme précisé au [point sur la mise à jour]()
+Une fois les changements effectué, il faut redémarer le service DNS comme précisé au [point sur la mise à jour](https://github.com/Pourbaix/ProjetAdminII/wiki/Documentation-du-service-A#Maintenance) avec la commande named -g.
 # Troubleshooting
 
 ## Procédures et collecte d'information
