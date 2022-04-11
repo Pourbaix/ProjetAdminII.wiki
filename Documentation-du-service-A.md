@@ -195,6 +195,7 @@ Il existe plusieurs façons de trouver et résoudre des problèmes de fonctionne
 - Erreur de syntax dans les fichiers de configuration: il faut veiller à bien indenter le code, à bien fermer chaque accolade et ne pas oublier de ";".
 - Erreur sur l'attribution du port pour le service DNS, à vérifier avec la commande `netstat -nltpu`
 - Oublier de lancer le processus named, il faut vérifier cela avec la commande `ps -A`. Si il n'est pas lancer entrer la commande `named -g`
+- Vérifier que les adresses IP sont correcte dans le fichier `named.conf` et dans le fichier de zone.
 
 À préciser que de manière général, named vous indiquera d'où viens l'erreur lors du lancement avec la command `named -g`
 
