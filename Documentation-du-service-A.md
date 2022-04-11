@@ -5,11 +5,11 @@ Les fichiers de configuration du service DNS se trouvent [ici](https://github.co
 Ils ont organisés de la manière suivante : 
 
 - Le fichier [l2-5.ephec-ti.be](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/l2-5.ephec-ti.be) qui représente la zone externe de l'entreprise avec les différents Ressource Records disponibles.
-- Le fichier [named.conf](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/named.conf) qui est le fichier de configuration du SOA et qui lui donne ses directives.
+- Le fichier [named.conf](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/named.conf) qui est le fichier de configuration du DNS et qui lui donne ses directives.
 
 ## named.conf
 
-### Configuration principale du SOA dans ```  option {}; ``` 
+### Configuration principale du DNS dans ```  option {}; ``` 
 
 ``` 
 	directory "/etc/bind";
@@ -17,7 +17,7 @@ Ils ont organisés de la manière suivante :
 	listen-on { any; };
 	listen-on-v6 { none; };
 
-	allow-query { any; }; // On autorise n'importe quelle machine à faire une requête vers notre SOA.
+	allow-query { any; }; // On autorise n'importe quelle machine à faire une requête vers notre DNS.
 
 	allow-transfer {
 		none;
@@ -29,7 +29,7 @@ Ils ont organisés de la manière suivante :
 	recursion no;
 ``` 
 
-### Configuration des zones du SOA 
+### Configuration de la zone du DNS
 
 Plus loin dans le fichier vient la configuration de la zone de notre entreprise,
 
@@ -49,7 +49,7 @@ zone "l2-5.ephec-ti.be" {
 
 ### - Configuration de la zone globale à proprement dit (l2-5.ephec-ti.be):
 
-On peut y paramètrer la durée pour laquelle cette information sera valable, ici 2419200. 
+On peut y paramètrer la durée pour laquelle l'information sera valable, ici 2419200. 
 
 ``` 
 
@@ -65,7 +65,7 @@ $TTL  604800
 
 ### - Configuration des autres services atteignables depuis internet:
 
-On remarque que chaque service possède une ligne qui lui est dédié dans la configuration. Ces lignes sont appellés Ressource Records et indique pour chaque type de requête (NS, MX, A, AAA, etc) à quelle serveur correspond chaque adresse.
+On remarque que chaque service possède une ligne qui lui est dédié dans la configuration. Ces lignes sont appellés Ressource Records et indique pour chaque type de requêtes (NS, MX, A, AAA, etc) à quelle serveur elle correspond.
 
 ``` 
 @           IN     NS      ns.l2-5.ephec-ti.be.
@@ -91,7 +91,7 @@ imap        IN      CNAME    mail
 
 ## Procédure pour mettre à jour le logiciel serveur :
 
-Il se peut que vous vouliez mettre à jour BIND pour obtenir des nouvelles fonctionnalités ou résoudre des bugs.
+Il se peut que vous vouliez mettre à jour BIND pour obtenir de nouvelles fonctionnalités ou résoudre des bugs.
 
 - Tout d'abord, pour savoir dans quelle version de BIND vous vous trouvé actuellement, il faut entrer la commande
 `named -v` (pour "named -version") sur le serveur.
@@ -103,25 +103,41 @@ BIND 9.11.3-1ubuntu1.17-Ubuntu (Extended Support Version) <id:a375815>
 ``` 
 Un résultat comme celui-ci devrait s'afficher.
 
-Si vous constater que la version est inférieur à la dernière version du logiciel et que vous souhaiter le mettre à jour, il faudra alors éxécuter la commande `apt update bind` qui va mettre à jour le logiciel.
+Si vous constatez que la version est inférieur à la dernière version du logiciel et que vous souhaiter le mettre à jour, il faudra alors éxécuter la commande `apt update bind` qui va mettre à jour le logiciel.
 
 - Premièrement exécutez la commande `sudo apt-get update` pour mettre à jour les packets de ubuntu.
-- Ensuite, il faut éxecuter la commande de mise à jour de la version de BIND à proprement dite, c'est à dire `sudo apt-get upgrade`.
-- Derinièrement pour être sûr d'installer la dernière version, effectuez la commande `sudo apt-get install bind9 bind9-doc dnsutils`.
+- Ensuite, il faut éxecuter la commande de mise à jour des version des logiciels à proprement dite, c'est à dire `sudo apt-get upgrade`.
+- Derinièrement pour être sûr d'installer la dernière version de BIND, effectuez la commande `sudo apt-get install bind9 bind9-doc dnsutils`.
 
 Une fois BIND mis à jour, il faut relancer le processus du DNS, car la mise à jour de BIND arrête automatiquement les processus liés.
 Pour ce faire, rien de plus simple, il suffit d'effectuer cette commande:
+
 ``` 
 named -g 
 ``` 
-**Voilà votre serveur DNS mis à jour !** 👍 
 
+**Voilà votre serveur DNS mis à jour !** 👍 
 
 ## Procédure à suivre en cas de modification d'adresse ip pour un serveur dans la zone externe de l'entreprise :
 
 Si il arrive, pour diverse raisons, qu'un serveur change d'adresse ip, il faut suivre une certaine procédure pour que le DNS continue de fonctionner correctement.
 
+Premièrement il faut, dans le fichier de zone, localiser l'endroit ou les Ressources Records de type A son définit.
 
+Voici un exemple:
+
+``` 
+ns          IN      A       192.168.0.1
+b2b         IN      A       192.168.0.2
+mail        IN      A       192.168.0.3
+``` 
+
+Deuxièmement, il faut localiser la ligne correspondant au service que l'on veut dont on veut changer l'adresse IP.
+
+Par exemple,  si on veut changer l'adresse IP du sereur Mail en 192.168.0.5, la ligne deviendra:
+``` 
+mail        IN      A       192.168.0.5
+``` 
 
 ## Procédure à suivre en cas d'ajout d'un nouveau serveur dans la zone externe de l'entreprise :
 
@@ -143,7 +159,7 @@ imap        IN      CNAME    mail
 ;
 ``` 
 
-Si on veut ajouter un serveur web par example, on devra ajouter une ligne de cette forme:
+Imaginons que l'on veut ajouter un serveur web, on devra alors ajouter une ligne de cette forme:
 
 ``` 
 www         IN      A       192.168.0.4
@@ -154,7 +170,7 @@ www         IN      A       192.168.0.4
 - La dernière partie **indique l'adresse IP du serveur** qui sera transmise lors d'une requête DNS envers ce dernier.
 
 
-Une fois les changements effectué, il faut redémarer le service DNS comme précisé au [point sur la mise à jour](https://github.com/Pourbaix/ProjetAdminII/wiki/Documentation-du-service-A#Maintenance) avec la commande `named -g`.
+Une fois les changements effectués, il faut redémarer le service DNS comme précisé au [point sur la mise à jour](https://github.com/Pourbaix/ProjetAdminII/wiki/Documentation-du-service-A#Maintenance) avec la commande `named -g`.
 
 # Troubleshooting
 
@@ -177,8 +193,10 @@ Il existe plusieurs façons de trouver et résoudre des problèmes de fonctionne
 ## Erreurs fréquentes
 
 - Erreur de syntax dans les fichiers de configuration: il faut veiller à bien indenter le code, à bien fermer chaque accolade et ne pas oublier de ";".
-- Erreur sur l'attribution du port pour le service DNS
-- 
+- Erreur sur l'attribution du port pour le service DNS, à vérifier avec la commande `netstat -nltpu`
+- Oublier de lancer le processus named, il faut vérifier cela avec la commande `ps -A`. Si il n'est pas lancer entrer la commande `named -g`
+
+À préciser que de manière général, named vous indiquera d'où viens l'erreur lors du lancement avec la command `named -g`
 
 
 
