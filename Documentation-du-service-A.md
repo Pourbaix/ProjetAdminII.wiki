@@ -5,7 +5,7 @@ Les fichiers de configuration du service DNS externe (SOA) se trouvent [ici](htt
 Ils ont organisés de la manière suivante : 
 
 - Le fichier [l2-5.ephec-ti.be](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/l2-5.ephec-ti.be) qui représente la zone externe de l'entreprise avec les différents Ressource Records disponibles.
-- Le fichier [named.conf](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/named.conf) qui est le fichier de configuration du DNS et qui lui donne ses directives.
+- Le fichier [named.conf](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/named.conf) qui est le fichier de configuration du SOA Externe et qui lui donne ses directives.
 
 ## named.conf
 
