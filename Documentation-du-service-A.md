@@ -1,6 +1,6 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service DNS se trouvent [ici](https://github.com/Pourbaix/ProjetAdminII/tree/main/SOA%20EXTERNE). 
+Les fichiers de configuration du service DNS externe (SOA) se trouvent [ici](https://github.com/Pourbaix/ProjetAdminII/tree/main/SOA%20EXTERNE). 
 
 Ils ont organisés de la manière suivante : 
 
@@ -9,7 +9,7 @@ Ils ont organisés de la manière suivante :
 
 ## named.conf
 
-### Configuration principale du DNS dans ```  option {}; ``` 
+### Configuration principale du SOA externe dans ```  option {}; ``` 
 
 ``` 
 	directory "/etc/bind";
@@ -116,7 +116,7 @@ Pour ce faire, rien de plus simple, il suffit d'effectuer cette commande:
 named -g 
 ``` 
 
-**Voilà votre serveur DNS mis à jour !** 👍 
+**Voilà votre serveur BIND mis à jour !** 👍 
 
 ## Procédure à suivre en cas de modification d'adresse ip pour un serveur dans la zone externe de l'entreprise :
 
