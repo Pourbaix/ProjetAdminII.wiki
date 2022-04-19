@@ -2,13 +2,18 @@
 
 Le client à une demande importante vis-à-vis du service VoIP.
 
-En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins suivants:
+En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins fonctionnels suivants:
 
 - Tous les employés doivent disposer d'une boîte leurs permettant de recevoir des messages vocaux.
 
 - L'adresse de contact de l'entreprise est contact@woodytoys.be
 
 - Tous les appels entrant doivent passer par le secrétaria.
+
+Nous pouvons également mettre en avant les besoins techniques suivants:
+
+- Le service DNS doit être fonctionnel.
+- Un serveur doit être disponible pour y configurer le service VoIp.
 
 ### Voici une liste exhaustive des postes VoIP disponibles:
 
@@ -82,6 +87,9 @@ Créé en mai 2006, il est basé sur Asterisk et est complêtement gratuit. Il p
 
 Suite à notre analyse nous choisissons Asterisk, car cette solution répond parfaitement au besoins du client. De plus il nous sera plutôt facile de l'implémenter car c'est la solution la plus complête et la mieux documentée. Sa communauté étant très imposante, il ne sera pas très dure de trouver une solution face à n'importe quel problème.
 
+## Schéma réseau:
+
+![infrastruture reseaux](https://user-images.githubusercontent.com/71372371/164057257-8fe71a67-aa18-4f55-80bf-25dcc5bfb40c.png)
 
 ## Eléments de configuration
 
