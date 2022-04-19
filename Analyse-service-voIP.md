@@ -94,6 +94,8 @@ Suite à notre analyse nous choisissons Asterisk, car cette solution répond par
 
 ![infrastruture reseaux](https://user-images.githubusercontent.com/71372371/164057257-8fe71a67-aa18-4f55-80bf-25dcc5bfb40c.png)
 
+Typiquement le port 5004
+
 ## Eléments de configuration
 
 - [ ] [Installer Asterisk sur le VPS](https://computingforgeeks.com/how-to-install-asterisk-pbx-on-ubuntu/),
