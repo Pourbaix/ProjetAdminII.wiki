@@ -66,7 +66,7 @@ Créé en mai 2006, il est basé sur Asterisk et est complêtement gratuit. Il p
 
 [Compare the Top 10 Best Open Source PBX Software of 2022](https://www.voipreview.org/business-voip/best-open-source-pbx-software) - 2022 par ?
 
-## Comparatif (non finalisé)
+## Comparatif
 
 ### Dans se comparatif nous avons mis en avant les besoins du client par rapport à la VoIP et nous avons également mis en avant la possibilité de faire passienter un appelant car si le directeur est occupé, il est b on de pouvoir faire passienter la paersonne souhaitant le contacter
 
