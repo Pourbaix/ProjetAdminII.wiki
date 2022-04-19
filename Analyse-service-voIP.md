@@ -13,7 +13,10 @@ En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins
 Nous pouvons également mettre en avant les besoins techniques suivants:
 
 - Le service DNS doit être fonctionnel.
+
 - Un serveur doit être disponible pour y configurer le service VoIp.
+
+- La connection entre les différents postes est opérationelle
 
 ### Voici une liste exhaustive des postes VoIP disponibles:
 
