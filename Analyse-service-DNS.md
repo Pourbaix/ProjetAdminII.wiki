@@ -32,7 +32,7 @@ Pour notre infrastructure, nous avons besoin d'un SOA externe, nous avons décid
 1. demarrage du serveur
 
 ## schema reseaux
-![](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/schema%20infrastructure.png)
+[schema reseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
 
 ## Description du serveur
 Le SOA EXTERNE : il écoutera sur le port 53 en udp. Et contiendra donc plusieurs Ressources records dont un de type NS pour le serveur responsable de la zone, un de type MX pour le serveur mail de la zone et bien évidemment des RR de types A pour les adresses ipv4 des serveurs autoritaires, mail, web et la voip .
