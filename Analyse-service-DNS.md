@@ -1,8 +1,9 @@
 # Besoins techniques
 
-Le client a besoin d’assurer des communications d’une part entre les membre de l’entreprise et d’autres part entre les membres de l’entreprise et l’extérieur. pour cela nous mettrons donc sur place un serveur DNS externe qui se chargera de gérer les requêtes venant des utilisateurs externes a l'entreprise.
-étant donné que l'entreprise dispose d'un site Web. nous avons besoin qu'il soit accessible depuis l'extérieur. notre SOA EXTERNE contiendra donc des informations sur le serveur web sur lequel est hébergé le site web
-DE même l'entreprise souhaite assurer les communications par courriel entre les membres de l'entreprise et l'extérieur. pour cela, notre SOA contiendra également les informations sur le serveur mail public de l'entreprise.
+Le client a besoin d’assurer des communications d’une part entre les membres de l’entreprise et d’autre part entre les membres de l’entreprise et l’extérieur. Pour cela, nous mettrons donc sur place un serveur DNS externe qui se chargera de gérer les requêtes venant des utilisateurs externes 
+à l'entreprise.
+Etant donné que l'entreprise dispose d'un site Web. nous avons besoin qu'il soit accessible depuis l'extérieur; notre SOA EXTERNE contiendra donc des informations sur le serveur web qui hébergera le site web.
+De même l'entreprise souhaite assurer les communications par courriel entre les membres de l'entreprise et l'extérieur; pour cela, notre SOA contiendra également les informations sur le serveur mail public de l'entreprise.
 
 
 # Identification et comparaison des solutions possibles
@@ -22,7 +23,7 @@ c'est un serveur Dns gratuit qui tourne sur des environnement linux et macOS. il
 
 
 ## Choix, descriptif précis et justification de la solution
-Pour notre infrastructure, nous avons besoin d'un SOA externe, nous avons décidé de travailler avec BIND9 car en plus d'être gratuit, il bénéficie d'un grand nombre de fonctionnalités dont l'autorité.  De plus il intègre le protocole DNSSEC qui rajoute une couche de sécurité a notre serveur, et il bénéficie d'une grande popularité ce qui peut s'avérer très utile pour le monitoring et les bugs
+Pour notre infrastructure, nous avons besoin d'un SOA externe, nous avons décidé de travailler avec BIND9 car en plus d'être gratuit, il bénéficie d'un grand nombre de fonctionnalités dont l'autorité.  De plus il intègre le protocole DNSSEC qui rajoute une couche de sécurité a notre serveur, et il bénéficie d'une grande popularité, ce qui peut s'avérer très utile pour le monitoring et les bugs
 
 ## Eléments de configuration
 1. installation de bind
