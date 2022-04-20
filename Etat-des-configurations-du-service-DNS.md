@@ -25,12 +25,13 @@ COPY l2-5.ephec-ti.be /etc/bind/
 #ouverture du port 53 en udp de image
 EXPOSE 53/udp 
 
-#demarrage du se
+#demarrage du serveur dns 
+CMD named -g
 
 
+  ```
 
-
-
-        ```
+2.fichier de configuration
+``````
 
 
