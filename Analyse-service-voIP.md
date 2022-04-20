@@ -1,4 +1,6 @@
-# Besoins techniques
+# Besoins 
+
+## Besions fonctionnels 
 
 Le client a une demande importante vis-à-vis du service VoIP.
 
@@ -10,7 +12,7 @@ En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins
 
 - Tous les appels entrant doivent passer par le secrétaria.
 
-Nous pouvons également mettre en avant les besoins techniques suivants:
+## Besoins techniques:
 
 - Le service DNS doit être fonctionnel.
 
