@@ -108,5 +108,7 @@ imap        IN      CNAME    mail
 
 ## APERCU DES RESULTATS
 
+![dig sur NS](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/DNS%20NS.png)
+
 
 
