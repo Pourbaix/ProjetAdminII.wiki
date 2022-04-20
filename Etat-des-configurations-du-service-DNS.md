@@ -5,25 +5,30 @@ toutes les étapes de configuration ont été décrites [ici](https://github.com
 l'ensemble des fichiers nécessaire a la configuration se trouve dans  [ce repertoire](https://github.com/Pourbaix/ProjetAdminII/tree/main/SOA%20EXTERNE). 
 on a donc:
 1. le dockerfile
-```options {
-    directory "/var/cache/bind";
+```FROM ubuntu:bionic 
+#image ubuntu
 
-    listen-on-v6 { none; }; #Le serveur n'écoute pas les requêtes depuis n'importe quelle interface en IPv6
+#mise a jour image et installation de bind9 
+RUN apt-get update \
+  && apt-get install -y \
+  bind9 \
+  bind9utils \
+  bind9-doc 
 
-    listen-on { any;}; #Le serveur écoute les requêtes depuis toutes les interfaces 
+# activation IPv4
+RUN sed -i 's/OPTIONS=.*/OPTIONS="-4 -u bind"/' /etc/default/bind9
 
-    dnssec-validation auto;
-    allow-query  {any;}; #Autorise les requêtes depuis n'importe quelle interface
+# copie des fichiers de configuration de la machine locale vers image docker
+COPY named.conf /etc/bind/ 
+COPY l2-5.ephec-ti.be /etc/bind/ 
 
-    allow-recursion { none; }; 
-    recursion no; 
-};
+#ouverture du port 53 en udp de image
+EXPOSE 53/udp 
 
-// ZONE EXTERNE
-zone "l2-1.ephec-ti.be"{
-        type master;
-        file "/etc/bind/l2-1.ephec-ti.be";
-};
+#demarrage du se
+
+
+
 
 
         ```
