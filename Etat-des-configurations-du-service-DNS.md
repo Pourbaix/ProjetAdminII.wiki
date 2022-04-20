@@ -110,5 +110,7 @@ imap        IN      CNAME    mail
 
 ![dig sur NS](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/DNS%20NS.png)
 
+![](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/dns%20checker%20web.png)
+
 
 
