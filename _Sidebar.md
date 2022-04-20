@@ -4,7 +4,7 @@
 * [[Analyse service DNS]]
 * [[Etat des configurations du service DNS]]
 * [[Documentation du service DNS]]
-* [[Sécurisation du service A]]
+* [[Sécurisation du service DNS]]
 
 # Service WEB
 * [[Analyse service WEB]]
