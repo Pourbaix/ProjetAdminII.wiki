@@ -188,7 +188,7 @@ Il existe plusieurs façons de trouver et résoudre des problèmes de fonctionne
 
 - Examiner les logs se trouvant dans "/var/log/bind" pour identifier un problème potentiel 
 - Utiliser la commande ["ps -A"](https://www.geeksforgeeks.org/ps-command-in-linux-with-examples/) pour vérifier que le processus nommé "named" tourne bien sur le serveur
-- Utiliser la commande ["netstat -nltpu"](https://www.howtogeek.com/513003/how-to-use-netstat-on-linux/) pour vérifier que le processus écoute bien sur le port 45 udp 
+- Utiliser la commande ["netstat -nltpu"](https://www.howtogeek.com/513003/how-to-use-netstat-on-linux/) pour vérifier que le processus écoute bien sur le port 53 udp 
 
 ## Erreurs fréquentes
 
