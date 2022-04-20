@@ -1,29 +1,26 @@
 # Besoins techniques
+La vente des produits s’effectue uniquement en B2B (revendeurs). L’entreprise dispose d’un portail Web public présentant ses produits (www.woodytoys.be),
+et d’un site de vente en ligne réservé aux revendeurs (b2b.woodytoys.be). Le
+code source de ces trois sites est pré-existant, il s’agit d’un site statique en
+HTML/CSS pour le site vitrine, et d’un site dynamique en PHP/MySQL
+pour le site de vente en ligne.
 
-Traduction du CdC en besoins techniques.  
 
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
+### Eléments techniques  
+* Mise en place d'une base de données MySQL pour sauvegarder les données
+* Mise en place s'un serveur web qui devra hébergé le site web public et le site B2B et d'une application générant les pages web (PHP)
+* Mise en place du site b2b.woodytoys.be
+* Mise en place du site www.woodytoys.be
 
 # Identification et comparaison des solutions possibles
+on distingue plusieurs serveurs web parmi lesquelles les plus connus sont APACHE, NGNIX, LIGHTTPD.
 
-Par ex : 
-
-## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
-
-
-## Comparatif (non finalisé)
-
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
+| APACHE |LIGHTTPD|  NGNIX|
+|---     |---	  |---	  |	|
+|Très populaire |  léger 	|   	léger|   	
+| open source 	|polyvalent   	|  polyvalent 	|   
+| mise à jour régulières	|   configuration facile	|  facilement configurable 	|   	
+| flexible	|   	|   	|   	
 
 
 ## Choix, descriptif précis et justification de la solution
