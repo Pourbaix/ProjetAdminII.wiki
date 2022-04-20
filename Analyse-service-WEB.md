@@ -16,24 +16,32 @@ pour le site de vente en ligne.
 on distingue plusieurs serveurs web parmi lesquelles les plus connus sont APACHE, NGNIX, LIGHTTPD.
 
 | APACHE |LIGHTTPD|  NGNIX|
-|---     |---	  |---	  |	|
-|Très populaire |  léger 	|   	léger|   	
-| open source 	|polyvalent   	|  polyvalent 	|   
-| mise à jour régulières	|   configuration facile	|  facilement configurable 	|   	
-| flexible	|   	|   	|   	
+|     ---     |   ---	  |      ---	  |
+|+Très populaire |  +léger 	|   	+léger|   	
+|+ open source 	|+polyvalent   	|  +polyvalent 	|   
+| +mise à jour régulières	|   +configuration facile	| +configuration facile 	|   	
+| +multiplateforme|  +open source 	|  +virtual hosting 	|   	
+| +flexible	|   +ssl support	|   +equilibrage de charge	|
+| +HTTPS	| +HTTPS  	| +reverse proxy  	|
+| +Virtual hosting	|   	| +evolutivité  	|
+| +ssl suport	|   	|   	+HTTPS|
+| - difficile a mettre en place|   	|   	|
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
-
-
-## Eléments de configuration
+Suite à l'analyse, nous avons choisir APACHE pour sa grande popularité premièrement, ce qui est un réel avantage en cas de bug et pour finir grâce au Virtual hosting , nous pourrons hébergé ces deux sites sur un seul serveur, ce qui permet d'économiser des ressources.  
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
+- [ ] Installer APACHE et ses utilitaires
+- [ ] configurer Apache:
+1. Adresses et ports
+1. sécurité
+1. virtuals hosts
+- [ ] installer et configurer le serveur SFTP pour le transfert de fichiers
+- [ ] installer et configurer le serveur MySQL
+- [ ] .installer et configurer PhpMyAdmin 
+
+
+toutes les sources peuvent etre re
