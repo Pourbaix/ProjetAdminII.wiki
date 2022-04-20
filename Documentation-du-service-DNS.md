@@ -140,7 +140,7 @@ mail        IN      A       192.168.0.5
 
 ## Procédure à suivre en cas d'ajout d'un nouveau serveur dans la zone externe de l'entreprise :
 
-Les modifications devrons s'effectuer dans le fichier de la zone dans laquelle vous ajouter le serveur (par exemple la zone externe de l'entreprise).
+Les modifications devrons s'effectuer dans le fichier de la zone dans lequel vous ajouter le serveur (par exemple la zone externe de l'entreprise).
 
 Imaginons que notre fichier de configuration contient les informations suivantes:
 
@@ -169,7 +169,7 @@ www         IN      A       192.168.0.4
 - La dernière partie **indique l'adresse IP du serveur** qui sera transmise lors d'une requête DNS envers ce dernier.
 
 
-Une fois les changements effectués, il faut redémarer le service DNS comme précisé au [point sur la mise à jour](https://github.com/Pourbaix/ProjetAdminII/wiki/Documentation-du-service-A#Maintenance) avec la commande `named -g`.
+Une fois les changements effectués, il faut redémarrer le service DNS comme précisé au [point sur la mise à jour](https://github.com/Pourbaix/ProjetAdminII/wiki/Documentation-du-service-A#Maintenance) avec la commande `named -g`.
 
 # Troubleshooting
 
@@ -179,7 +179,7 @@ Il existe plusieurs façons de trouver et résoudre des problèmes de fonctionne
 
 ### Depuis l'extérieur du serveur:
 
-- Utiliser la commande ["dig"](https://phoenixnap.com/kb/linux-dig-command-examples) pour tester des requêtes vers le dns et voir si tout les Ressources Records sont opérationnels.
+- Utiliser la commande ["dig"](https://phoenixnap.com/kb/linux-dig-command-examples) pour tester des requêtes vers le DNS et voir si tous les Ressources Records sont opérationnels.
 - Utiliser la commande ["ping"](https://www.wikihow.com/Ping-in-Linux) pour tester l'adressage Ip sur le serveur DNS (couche 1 et 2)
 
 
@@ -188,16 +188,16 @@ Il existe plusieurs façons de trouver et résoudre des problèmes de fonctionne
 - Examiner les logs se trouvant dans "/var/log/bind" pour identifier un problème potentiel 
 - Utiliser la commande ["ps -A"](https://www.geeksforgeeks.org/ps-command-in-linux-with-examples/) pour vérifier que le processus nommé "named" tourne bien sur le serveur
 - Utiliser la commande ["netstat -nltpu"](https://www.howtogeek.com/513003/how-to-use-netstat-on-linux/) pour vérifier que le processus écoute bien sur le port 53 udp 
-- Faire vérifier la syntaxe des fichiers de zone avec la commande `named-checkconf` + **le chemin vers le fichier**.
+- Faire vérifier la syntaxe des fichiers de zones avec la commande `named-checkconf` + **le chemin vers le fichier**.
 
 ## Erreurs fréquentes
 
-- Erreur de syntax dans les fichiers de configuration: il faut veiller à bien indenter le code, à bien fermer chaque accolade et ne pas oublier de ";".
-- Erreur sur l'attribution du port pour le service DNS, à vérifier avec la commande `netstat -nltpu`
-- Oublier de lancer le processus named, il faut vérifier cela avec la commande `ps -A`. Si il n'est pas lancer entrer la commande `named -g`
-- Vérifier que les adresses IP sont correcte dans le fichier `named.conf` et dans le fichier de zone.
+- Erreur de syntax dans les fichiers de configuration: il faut veiller à bien indenter le code, à bien fermer chaque accolade et ne pas oublier de ";" en fin de ligne.
+- Erreur sur l'attribution du port pour le service DNS, à vérifier avec la commande `netstat -nltpu`.
+- Oublier de lancer le processus named, il faut vérifier cela avec la commande `ps -A`. Si il n'est pas lancer entrer la commande `named -g`.
+- Vérifier que les adresses IP sont correctes dans le fichier `named.conf` et dans le fichier de zone.
 
-À préciser que de manière général, named vous indiquera d'où viens l'erreur lors du lancement avec la command `named -g`
+À préciser que d'une manière générale, named vous indiquera d'où viens l'erreur lors du lancement avec la command `named -g`.
 
 
 
