@@ -96,7 +96,10 @@ Suite à notre analyse nous choisissons Asterisk, car cette solution répond par
 
 
 Le serv ice VoIp se situe donc dans la zone DMZ car c'est un service accessible depuis l'exétrieur.
-Typiquement le port 5004 est exposé pour transmettre le flux de données media et le port 5060 est exposé pour transmettre les signaux de signalisation.
+
+Typiquement deux ports sont exposés:
+- le port 5004 est exposé pour transmettre le flux de données media,
+- le port 5060 est exposé pour transmettre les signaux de signalisation.
 
 ## Eléments de configuration
 
