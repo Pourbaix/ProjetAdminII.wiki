@@ -1,4 +1,4 @@
-# Besoins 
+# Besoins:
 
 ## Besions fonctionnels 
 
@@ -12,7 +12,7 @@ En effet, depuis le cahier des charges, nous pouvons mettre en avant les besoins
 
 - Tous les appels entrant doivent passer par le secrétaria.
 
-## Besoins techniques:
+## Besoins techniques
 
 - Le service DNS doit être fonctionnel.
 
