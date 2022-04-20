@@ -2,10 +2,10 @@
 
 Les fichiers de configuration du service DNS externe (SOA) se trouvent [ici](https://github.com/Pourbaix/ProjetAdminII/tree/main/SOA%20EXTERNE). 
 
-Ils ont organisés de la manière suivante : 
+Ils sont organisés de la manière suivante : 
 
 - Le fichier [l2-5.ephec-ti.be](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/l2-5.ephec-ti.be) qui représente la zone externe de l'entreprise avec les différents Ressource Records disponibles.
-- Le fichier [named.conf](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/named.conf) qui est le fichier de configuration du SOA Externe et qui lui donne ses directives.
+- Le fichier [named.conf](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/named.conf) qui est le fichier de configuration du SOA externe et qui lui donne ses directives.
 
 ## named.conf
 
@@ -65,7 +65,7 @@ $TTL  604800
 
 ### - Configuration des autres services atteignables depuis internet:
 
-On remarque que chaque service possède une ligne qui lui est dédié dans la configuration. Ces lignes sont appellés Ressource Records et indique pour chaque type de requêtes (NS, MX, A, AAA, etc) à quelle serveur elle correspond.
+On remarque que chaque service possède une ligne qui lui est dédiée dans la configuration. Ces lignes sont appellées Ressource Records et indiquent pour chaque type de requêtes (NS, MX, A, AAA, etc) à quelle serveur elles correspondent.
 
 ``` 
 @           IN     NS      ns.l2-5.ephec-ti.be.
@@ -103,10 +103,10 @@ BIND 9.11.3-1ubuntu1.17-Ubuntu (Extended Support Version) <id:a375815>
 ``` 
 Un résultat comme celui-ci devrait s'afficher.
 
-Si vous constatez que la version est inférieur à la dernière version du logiciel et que vous souhaiter le mettre à jour, il faudra alors éxécuter la commande `apt update bind` qui va mettre à jour le logiciel.
+Si vous constatez que la version est inférieure à la dernière version du logiciel et que vous souhaiter le mettre à jour, il faudra alors éxécuter la commande `apt update bind` qui va mettre à jour le logiciel.
 
 - Premièrement exécutez la commande `sudo apt-get update` pour mettre à jour les packets de ubuntu.
-- Dernièrement pour être sûr d'installer la dernière version de BIND, effectuez la commande `sudo apt-get install bind9 bind9-doc dnsutils`.
+- Deuxièmement pour être sûr d'installer la dernière version de BIND, effectuez la commande `sudo apt-get install bind9 bind9-doc dnsutils`.
 
 Une fois BIND mis à jour, il faut relancer le processus du DNS, car la mise à jour de BIND arrête automatiquement les processus liés.
 Pour ce faire, rien de plus simple, il suffit d'effectuer cette commande:
