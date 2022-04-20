@@ -29,7 +29,8 @@ Pour notre infrastructure, nous avons besoin d'un SOA externe, nous avons décid
 1. installation de bind
 1. modification du fichier de configuration comme serveur autoritaire
 1. mise en place du fichier de zone
-1. demarrage du serveur
+1. configuration de la délégation au niveau de la zone parent
+1. démarrage du serveur bind
 
 ## schema reseaux
 [schema reseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
