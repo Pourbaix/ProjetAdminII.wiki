@@ -106,8 +106,7 @@ Un résultat comme celui-ci devrait s'afficher.
 Si vous constatez que la version est inférieur à la dernière version du logiciel et que vous souhaiter le mettre à jour, il faudra alors éxécuter la commande `apt update bind` qui va mettre à jour le logiciel.
 
 - Premièrement exécutez la commande `sudo apt-get update` pour mettre à jour les packets de ubuntu.
-- Ensuite, il faut éxecuter la commande de mise à jour des version des logiciels à proprement dite, c'est à dire `sudo apt-get upgrade`.
-- Derinièrement pour être sûr d'installer la dernière version de BIND, effectuez la commande `sudo apt-get install bind9 bind9-doc dnsutils`.
+- Dernièrement pour être sûr d'installer la dernière version de BIND, effectuez la commande `sudo apt-get install bind9 bind9-doc dnsutils`.
 
 Une fois BIND mis à jour, il faut relancer le processus du DNS, car la mise à jour de BIND arrête automatiquement les processus liés.
 Pour ce faire, rien de plus simple, il suffit d'effectuer cette commande:
