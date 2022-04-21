@@ -44,4 +44,4 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - [ ] .installer et configurer PhpMyAdmin 
 
 
-toutes les sources peuvent etre re
+toutes les sources peuvent être retrouvées [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB)
