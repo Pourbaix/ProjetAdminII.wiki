@@ -9,19 +9,25 @@
 - Date: ? Dernière modif => 03/03/2020
 - Consulté le: 19/04/2022
 
-### - 2 https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
+### - 2 https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/
 
-- Titre: Comparison of DNS server software
-- Auteur: ?
+- Titre: the battle of the web servers apache vs nginx vs lighttpd
+- Auteur: sagar parajuli?
 - Date: ? Dernière modif => 28/03/2022
-- Consulté le: 17/3/2022
+- Consulté le: 20/04/2022
 
-### - 3 https://serverspace.io/support/help/configure-bind9-dns-server-on-ubuntu/
+### - 3 https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/
 
-- Titre: How to Configure BIND9 DNS Server on Ubuntu 20.04
-- Auteur: Joe Harris
-- Date: 15 septembre 2020
-- Consulté le: 20/3/2022
+- Titre:Qu’est ce qu’Apache ? Une description complète du Serveur Web Apache
+- Auteur: Ismail
+- Date: ? derniere modif => 14/04/2022
+- Consulté le: 20/04/2022
 
+### - 4 https://doc.ubuntu-fr.org/apache2
+
+- Titre: Apache2
+- Auteur: krodelabestiole
+- Date: ? derniere modif => 15/02/2022
+- Consulté le: 20/04/2022
 
 
