@@ -57,15 +57,18 @@ Voici les technologies trouvées après quelques recherches:
 ### - A. Asterisk:
 
 Asterisk est un logiciel PABX (Autocommutateur téléphonique privé) créé en 1999 par Mark Spencer. Ce logiciel est très utilisé dans les entreprises ou les call-centers et est à la base de nombreux autres logiciels de communication. Il offre une grande variété de possbilités avec des caractéristiques avantageuses pour notre client comme la possibilité de bloquer des appels et/ou de les forwarder (pour le secrétaria), mettre en place des musiques d'attente, etc. En bref une solution complète et intéressante pour notre client. Il est également bien documenté et possède une grosse communauté.
+[Histoire d'Asterisk](https://en.wikipedia.org/wiki/Asterisk_(PBX))
 
 ### - B. SIPfoundry:
 
 Créé en 2004, SIPfoundry est l'un des principaux concurrent d'Asterisk. Il est assez customisable pour convenir au besoins du clients en proposant à peu près les mêmes fonctionnalitées qu'Asterisk. Il est totalement gratuit (pour sa configuration et son installation sur un serveur) mais propose des solutions payantes préconfigurées.
-
+[Histoire de SIPfoundry](https://en.wikipedia.org/wiki/SIPfoundry)
 
 ### - C. Elastix:
 
 Créé en mai 2006, il est basé sur Asterisk et est complêtement gratuit. Il propose des fonctionnalités très interessantes dans une interface simple.
+[Histoire de Elastix](https://en.wikipedia.org/wiki/Elastix)
+
 
 ## Sources:
 
