@@ -69,13 +69,7 @@ Créé en mai 2006, il est basé sur Asterisk et est complêtement gratuit. Il p
 
 ### sources:
 
-[5 Best Free and Open Source VoIP Software](https://www.itfirms.co/best-voip-software/) - 20 Avril 2021 par un Admin de ITFIRMS
-
-[VoIP Software The 10 Best Free and Open Source VoIP Software](https://www.goodfirms.co/blog/the-10-best-free-and-open-source-voip-software) - par Jemimah Rodriguez
-
-[10 Best Free Open Source PBX Software Solutions](https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/) - 23 septembre 2016 par Matt Grech
-
-[Compare the Top 10 Best Open Source PBX Software of 2022](https://www.voipreview.org/business-voip/best-open-source-pbx-software) - 2022 par ?
+[Point 4 à 7 de la bibliographie](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie)
 
 ## Comparatif
 
