@@ -23,6 +23,33 @@
 - Date: 15 septembre 2020
 - Consulté le: 20/3/2022
 
+### - 4 https://www.itfirms.co/best-voip-software/ 
+
+- Titre: 5 Best Free and Open Source VoIP Software
+- Auteur: Admin de ITFIRMS
+- Date: ?
+- Consulté le: 08/04
+
+### - 5 https://www.goodfirms.co/blog/the-10-best-free-and-open-source-voip-software
+
+- Titre: The 10 Best Free and Open Source VoIP Software
+- Auteur: Jemimah Rodriguez 
+- Date: ?
+- Consulté le: 08/04
+
+### - 6 https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/
+
+- Titre: 10 Best Free Open Source PBX Software Solutions
+- Auteur: Matt Grech
+- Date: 23 septembre 2016
+- Consulté le: 09/04
+
+### - 7 https://www.voipreview.org/business-voip/best-open-source-pbx-software
+
+- Titre: Compare the Top 10 Best Open Source PBX Software of 2022
+- Auteur: ?
+- Date: ?
+- Consulté le: 11/04
 
 
 
