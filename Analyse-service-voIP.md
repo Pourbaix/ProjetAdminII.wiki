@@ -67,7 +67,7 @@ Créé en 2004, SIPfoundry est l'un des principaux concurrent d'Asterisk. Il est
 
 Créé en mai 2006, il est basé sur Asterisk et est complêtement gratuit. Il propose des fonctionnalités très interessantes dans une interface simple.
 
-### sources:
+## Sources:
 
 [Point 4 à 7 de la bibliographie](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie)
 
