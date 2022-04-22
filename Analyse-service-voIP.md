@@ -56,7 +56,7 @@ Voici les technologies trouvées après quelques recherches:
 
 ### - A. Asterisk:
 
-Asterisk est un logiciel PABX (Autocommutateur téléphonique privé) créé en 1999 par Mark Spencer. Ce logiciel est très utilisé dans les entreprises ou les call-centers et est à la base de nombreux autres logiciels de communication. Il offre une grande variété de possbilités avec des caractéristiques avantageuses pour notre client comme la possibilité de bloquer des appels et/ou de les forwarder (pour le secrétaria), mettre en place des musiques d'attente, etc. En bref une solution complète et intéressante pour notre client. Il est également bien documenté et possède une grosse communauté.
+Asterisk est un logiciel PABX (Autocommutateur téléphonique privé) créé en 1999 par Mark Spencer. Ce logiciel est très utilisé dans les entreprises ou les call-centers et est à la base de nombreux autres logiciels de communication (voir point 7 de la bibliographie). Il offre une grande variété de possbilités avec des caractéristiques avantageuses pour notre client comme la possibilité de bloquer des appels et/ou de les forwarder (pour le secrétaria), mettre en place des musiques d'attente, etc. En bref une solution complète et intéressante pour notre client. Il est également bien documenté et possède une grosse communauté.
 [Histoire d'Asterisk](https://en.wikipedia.org/wiki/Asterisk_(PBX))
 
 ### - B. SIPfoundry:
