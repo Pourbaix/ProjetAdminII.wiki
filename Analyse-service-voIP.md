@@ -101,6 +101,8 @@ Typiquement deux ports sont exposés:
 - le port 5004 est exposé pour transmettre le flux de données media,
 - le port 5060 est exposé pour transmettre les signaux de signalisation.
 
+[Point 8](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie)
+
 ## Eléments de configuration
 
 - [ ] [Installer Asterisk sur le VPS](https://computingforgeeks.com/how-to-install-asterisk-pbx-on-ubuntu/),
