@@ -51,5 +51,12 @@
 - Date: ?
 - Consulté le: 11/04
 
+### - 8 https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers
+
+- Titre: List of TCP and UDP port numbers
+- Auteur: ?
+- Date: dernière modification => 20 April 2022
+- Consulté: 10 mars 2022
+
 
 
