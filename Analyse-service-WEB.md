@@ -56,10 +56,6 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 [schema reseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
 
 ## Description du serveur
-Étant donné que les sites web doivent être accessible depuis l'extérieur, nous avons placé le serveur web dans la DMZ qui fra.
-
-Concernant le serveur DB, ne devant pas être accessible de l'extérieur, nous l'avons placé sur le vps contenant tous les services internes.
-
-Le serveur web écoutera sur le port 80 tandis que le serveur de base de donnée écoutera le port 3306.
+Le web serveur : il écoutera sur le port 443 en tcp/udp. il hébergera donc le site vitrine www et site b2b . étant donné qu'il recevra les requetés venant de extérieur, nous l'avons placé pour des raisons de sécurité  dans une DMZ afin de limiter les dégâts en cas d’intrusion. 
 
 toutes les sources peuvent être retrouvées [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB)
