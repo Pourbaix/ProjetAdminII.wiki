@@ -30,6 +30,7 @@ on distingue plusieurs serveurs web parmi lesquelles les plus connus sont APACHE
 
 ## Choix, descriptif précis et justification de la solution
 Au vu de toutes les caractéristiques présentées plus haut, on peut dire que clairement affirmer que ces solutions se valent largement. En effet, ces deux serveurs sont capables de gérer diverses charges de travail et de collaborer avec d’autres logiciels pour fournir un rendu web complet. la documentation et le monitoring etant des aspects incontournable de notre projet, nous avons choisi APACHE non pas parce que c'est le meilleur, mais parce qu'il dispose d'une documentation très fournie ce qui peut être un réel avantage dans la configuration, la rédaction de la documentation et le monitoring. De plus APACHE permet des configurations additionnelles grâce au notamment au .htaccess
+Les sources peuvent être retrouvées entre le point 9 et 11 [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB) 
 
 # ETAPES DE REALISATION 
 les contraintes de réalisation etant l'utilisation d'une base de données mysql + le language php, nous mettrons donc en place une solution LAMP (Linux Apache Mysql Php).<br/>
@@ -51,6 +52,7 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 1. Créez une nouvelle base de données et un utilisateur
 
 - [ ] .installer et configurer PhpMyAdmin
+Les sources peuvent être retrouvées au point 12 et 13 [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB) 
 
 ## Schema reseaux
 [schema reseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
