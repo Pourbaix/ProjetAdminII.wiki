@@ -55,7 +55,7 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - [ ] .installer et configurer PhpMyAdmin <br/>
 
 
-Les sources peuvent être retrouvées au point 12 et 13 [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB) 
+Les sources peuvent être retrouvées au point 12  [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB) 
 
 ## Schema reseaux
 [schema reseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
