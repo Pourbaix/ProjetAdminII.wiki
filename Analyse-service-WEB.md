@@ -63,4 +63,3 @@ Les sources peuvent être retrouvées au point 12 et 13 [ici](https://github.com
 ## Description du serveur
 Le web serveur : il écoutera sur le port 443 en tcp/udp. il hébergera donc le site vitrine www et site b2b . étant donné qu'il recevra les requetés venant de extérieur, nous l'avons placé pour des raisons de sécurité  dans une DMZ afin de limiter les dégâts en cas d’intrusion. 
 
-toutes les sources peuvent être retrouvées [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB)
