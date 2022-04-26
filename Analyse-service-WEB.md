@@ -26,12 +26,15 @@ on distingue plusieurs serveurs web parmi lesquelles les plus connus sont APACHE
 | Virtual hosting	|   oui	| oui	|
 | documentation|   tres fournie	|   unpeu moins fournie|
 |Configuration |   par repertoire via .htaccess	|    limitée	|
+<br/>
+
+Les sources peuvent être retrouvées entre le point 9 et 11 [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB) 
 
 
 ## Choix, descriptif précis et justification de la solution
-Au vu de toutes les caractéristiques présentées plus haut, on peut dire que clairement affirmer que ces solutions se valent largement. En effet, ces deux serveurs sont capables de gérer diverses charges de travail et de collaborer avec d’autres logiciels pour fournir un rendu web complet. la documentation et le monitoring etant des aspects incontournable de notre projet, nous avons choisi APACHE non pas parce que c'est le meilleur, mais parce qu'il dispose d'une documentation très fournie ce qui peut être un réel avantage dans la configuration, la rédaction de la documentation et le monitoring. De plus APACHE permet des configurations additionnelles grâce au notamment au .htaccess <br/>
+Au vu de toutes les caractéristiques présentées plus haut, on peut dire que clairement affirmer que ces solutions se valent largement. En effet, ces deux serveurs sont capables de gérer diverses charges de travail et de collaborer avec d’autres logiciels pour fournir un rendu web complet. la documentation et le monitoring etant des aspects incontournable de notre projet, nous avons choisi APACHE non pas parce que c'est le meilleur, mais parce qu'il dispose d'une documentation très fournie ce qui peut être un réel avantage dans la configuration, la rédaction de la documentation et le monitoring. De plus APACHE permet des configurations additionnelles grâce au notamment au .htaccess  [[14]](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB) <br/>
 
-Les sources peuvent être retrouvées entre le point 9 et 11 [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB) 
+
 
 # ETAPES DE REALISATION 
 les contraintes de réalisation etant l'utilisation d'une base de données mysql + le language php, nous mettrons donc en place une solution LAMP (Linux Apache Mysql Php).<br/>
@@ -61,5 +64,5 @@ Les sources peuvent être retrouvées au point 12 et 13 [ici](https://github.com
 [schema reseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
 
 ## Description du serveur
-Le web serveur : il écoutera sur le port 443 en tcp/udp. il hébergera donc le site vitrine www et site b2b . étant donné qu'il recevra les requetés venant de extérieur, nous l'avons placé pour des raisons de sécurité  dans une DMZ afin de limiter les dégâts en cas d’intrusion. 
+Le web serveur : il écoutera sur le port 443 en tcp. il hébergera donc le site vitrine www et site b2b . étant donné qu'il recevra les requetés venant de extérieur, nous l'avons placé pour des raisons de sécurité  dans une DMZ afin de limiter les dégâts en cas d’intrusion. 
 
