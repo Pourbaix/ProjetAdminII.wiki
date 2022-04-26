@@ -40,10 +40,7 @@ Le SOA EXTERNE : il écoutera sur le port 53 en udp. Et contiendra donc plusieur
 Son rôle étant de recevoir les requêtes d’un utilisateur externe au réseau, pour des raisons de sécurité nous l’avons placer dans une DMZ afin de limiter les dégâts en cas d’intrusion
 
 
-## sources utilisées:
-* [Point 1 de la biblio](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie)
-* [Point 2 de la biblio](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie)
-* [Point 3 de la biblio](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie)
+## sources utilisées sont [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-DNS)
 
 
 
