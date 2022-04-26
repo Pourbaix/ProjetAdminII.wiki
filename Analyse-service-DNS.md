@@ -19,7 +19,7 @@ qui dispose de toutes les fonctionnalités de bind et bénéficie en plus d'une 
 * Dnsmasq
 c'est un serveur Dns gratuit qui tourne sur des environnement linux et macOS. il intègre donc l'aspect securit grâce au DNSSEC mais ne possede pas le mode récursif. a noter également qu'il intègre que partiellement la fonctionnalité faisant autorité et n'intègre pas du tout la fonctionnalité TSIG
 
-sources peuvent etre retrouvées aux point  [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-DNS)
+## sources peuvent être retrouvées aux point 1, 2  [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-DNS)
 
 
 ## Choix, descriptif précis et justification de la solution
@@ -40,7 +40,7 @@ Le SOA EXTERNE : il écoutera sur le port 53 en udp. Et contiendra donc plusieur
 Son rôle étant de recevoir les requêtes d’un utilisateur externe au réseau, pour des raisons de sécurité nous l’avons placer dans une DMZ afin de limiter les dégâts en cas d’intrusion
 
 
-## sources utilisées sont [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-DNS)
+
 
 
 
