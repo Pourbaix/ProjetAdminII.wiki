@@ -61,7 +61,7 @@ Asterisk est un logiciel PABX (Autocommutateur téléphonique privé) créé en 
 
 ### - B. SIPfoundry:
 
-Créé en 2004, SIPfoundry est l'un des principaux concurrent d'Asterisk. Il est assez customisable pour convenir au besoins du clients en proposant à peu près les mêmes fonctionnalitées qu'Asterisk [(7, 6)](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie). Il est totalement gratuit (pour sa configuration et son installation sur un serveur) mais propose des solutions payantes préconfigurées.
+Créé en 2004, SIPfoundry est l'un des principaux concurrent d'Asterisk. Il est assez customisable pour convenir au besoins du clients en proposant à peu près les mêmes fonctionnalitées qu'Asterisk [(6)](https://github.com/Pourbaix/ProjetAdminII/wiki/Bibliographie). Il est totalement gratuit (pour sa configuration et son installation sur un serveur) mais propose des solutions payantes préconfigurées.
 [Histoire de SIPfoundry](https://en.wikipedia.org/wiki/SIPfoundry)
 
 ### - C. Elastix:
