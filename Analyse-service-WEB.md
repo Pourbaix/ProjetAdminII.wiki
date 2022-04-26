@@ -29,7 +29,8 @@ on distingue plusieurs serveurs web parmi lesquelles les plus connus sont APACHE
 
 
 ## Choix, descriptif précis et justification de la solution
-Au vu de toutes les caractéristiques présentées plus haut, on peut dire que clairement affirmer que ces solutions se valent largement. En effet, ces deux serveurs sont capables de gérer diverses charges de travail et de collaborer avec d’autres logiciels pour fournir un rendu web complet. la documentation et le monitoring etant des aspects incontournable de notre projet, nous avons choisi APACHE non pas parce que c'est le meilleur, mais parce qu'il dispose d'une documentation très fournie ce qui peut être un réel avantage dans la configuration, la rédaction de la documentation et le monitoring. De plus APACHE permet des configurations additionnelles grâce au notamment au .htaccess
+Au vu de toutes les caractéristiques présentées plus haut, on peut dire que clairement affirmer que ces solutions se valent largement. En effet, ces deux serveurs sont capables de gérer diverses charges de travail et de collaborer avec d’autres logiciels pour fournir un rendu web complet. la documentation et le monitoring etant des aspects incontournable de notre projet, nous avons choisi APACHE non pas parce que c'est le meilleur, mais parce qu'il dispose d'une documentation très fournie ce qui peut être un réel avantage dans la configuration, la rédaction de la documentation et le monitoring. De plus APACHE permet des configurations additionnelles grâce au notamment au .htaccess <br/>
+
 Les sources peuvent être retrouvées entre le point 9 et 11 [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB) 
 
 # ETAPES DE REALISATION 
@@ -51,7 +52,9 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 1. changer le mot de passe
 1. Créez une nouvelle base de données et un utilisateur
 
-- [ ] .installer et configurer PhpMyAdmin
+- [ ] .installer et configurer PhpMyAdmin <br/>
+
+
 Les sources peuvent être retrouvées au point 12 et 13 [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB) 
 
 ## Schema reseaux
