@@ -50,7 +50,10 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 1. changer le mot de passe
 1. Créez une nouvelle base de données et un utilisateur
 
-- [ ] .installer et configurer PhpMyAdmin:
+- [ ] .installer et configurer PhpMyAdmin
+
+## Schema reseaux
+[schema reseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
 
 ## Description du serveur
 
