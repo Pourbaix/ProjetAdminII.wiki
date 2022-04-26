@@ -13,35 +13,45 @@ pour le site de vente en ligne.
 * Mise en place du site www.woodytoys.be
 
 # Identification et comparaison des solutions possibles
-on distingue plusieurs serveurs web parmi lesquelles les plus connus sont APACHE, NGNIX, LIGHTTPD.
+on distingue plusieurs serveurs web parmi lesquelles les plus connus sont APACHE et NGNIX.
 
-| APACHE |LIGHTTPD|  NGNIX|
+| CARACTERISQUES |APACHE|  NGNIX|
 |     ---     |   ---	  |      ---	  |
-|+Très populaire |  +léger 	|   	+léger|   	
-|+ open source 	|+polyvalent   	|  +polyvalent 	|   
-| +mise à jour régulières	|   +configuration facile	| +configuration facile 	|   	
-| +multiplateforme|  +open source 	|  +virtual hosting 	|   	
-| +flexible	|   +ssl support	|   +equilibrage de charge	|
-| +HTTPS	| +HTTPS  	| +reverse proxy  	|
-| +Virtual hosting	|   	| +evolutivité  	|
-| +ssl suport	|   	|   	+HTTPS|
-| - difficile a mettre en place|   	|   	|
+|Fonction  | serveur web <br />  serveur Proxy	|   serveur web <br />  serveur proxy <br /> Email proxy <br /> load-balancer|  
+| systeme d'exploitation | toutes les plateformes unix <br /> windows  	|  toutes les plateforme linux <br /> windows<br /> IBM AIX HP-UX  	|   
+| Architecture logicielle |   basé sur processus/thread| basé sur les évènements	|   	
+| contenus web statiques| oui	|  oui	|   	
+| contenu web dynamique|  oui	|   non|
+| HTTPS	| oui	| oui	|
+| Virtual hosting	|   oui	| oui	|
+| documentation|   tres fournie	|   unpeu moins fournie|
+|Configuration |   par repertoire via .htaccess	|    limitée	|
 
 
 ## Choix, descriptif précis et justification de la solution
+Au vu de toutes les caractéristiques présentées plus haut, on peut dire que clairement affirmer que ces solutions se valent largement. En effet, ces deux serveurs sont capables de gérer diverses charges de travail et de collaborer avec d’autres logiciels pour fournir un rendu web complet. la documentation et le monitoring etant des aspects incontournable de notre projet, nous avons choisi APACHE non pas parce que c'est le meilleur, mais parce qu'il dispose d'une documentation très fournie ce qui peut être un réel avantage dans la configuration, la rédaction de la documentation et le monitoring. De plus APACHE permet des configurations additionnelles grâce au notamment au .htaccess
 
-Suite à l'analyse, nous avons choisir APACHE pour sa grande popularité premièrement, ce qui est un réel avantage en cas de bug et pour finir grâce au Virtual hosting , nous pourrons hébergé ces deux sites sur un seul serveur, ce qui permet d'économiser des ressources.  
+# ETAPES DE REALISATION 
+les contraintes de réalisation etant l'utilisation d'une base de données mysql + le language php, nous mettrons donc en place une solution LAMP (Linux Apache Mysql Php).<br/>
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
-
+-[ ] mettre a jour le système
 - [ ] Installer APACHE et ses utilitaires
 - [ ] configurer Apache:
-1. Adresses et ports
-1. sécurité
-1. virtuals hosts
-- [ ] installer et configurer le serveur SFTP pour le transfert de fichiers
-- [ ] installer et configurer le serveur MySQL
-- [ ] .installer et configurer PhpMyAdmin 
+1. choisir le profil apache secure pour n'ouvrir que le port 443 et y autorisé le traffic
+1. creer les virtuals hosts
+- [ ] Installer php:
+1. Modifiez le fichier de configuration situé dans /etc/php/7.4/apache2/php.inipour activer davantage d'erreurs descriptives, la journalisation et de meilleures performances.
+1. Créez le répertoire de journaux pour PHP
+- [ ] installer et configurer le serveur MySQL:
+1. supprimer l'acces anonyme
+1. enlever l'acces root a distance
+1. supprimer la base de donnée test et son acces
+1. changer le mot de passe
+1. Créez une nouvelle base de données et un utilisateur
 
+- [ ] .installer et configurer PhpMyAdmin:
+
+## Description du serveur
 
 toutes les sources peuvent être retrouvées [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-WEB)
