@@ -87,5 +87,11 @@
 - Date: ? derniere modif => 15/02/2022
 - Consulté le: 20/04/2022
 
+### -13 https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-ubuntu-20-04/
+
+- Titre: how to install lamp stack on ubuntu
+- Auteur: Linode
+- Date: ? derniere modif => 25/02/2022
+- Consulté le: 23/04/2022
 
 
