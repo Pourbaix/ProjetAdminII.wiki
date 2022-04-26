@@ -19,7 +19,7 @@ qui dispose de toutes les fonctionnalités de bind et bénéficie en plus d'une 
 * Dnsmasq
 c'est un serveur Dns gratuit qui tourne sur des environnement linux et macOS. il intègre donc l'aspect securit grâce au DNSSEC mais ne possede pas le mode récursif. a noter également qu'il intègre que partiellement la fonctionnalité faisant autorité et n'intègre pas du tout la fonctionnalité TSIG <br/>
 
- les sources peuvent être retrouvées aux point 1, 2  [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-DNS)
+ les sources peuvent être retrouvées aux points 1 et 2  [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-DNS)
 
 
 ## Choix, descriptif précis et justification de la solution
@@ -31,6 +31,9 @@ Pour notre infrastructure, nous avons besoin d'un SOA externe, nous avons décid
 1. mise en place du fichier de zone
 1. configuration de la délégation au niveau de la zone parent
 1. démarrage du serveur bind
+
+la source utilisée au se trouve au point 3 [ici](https://github.com/Pourbaix/ProjetAdminII/wiki/Sources-DNS)
+
 
 ## schema reseaux
 [schema reseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
