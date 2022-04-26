@@ -37,7 +37,7 @@ Les sources peuvent être retrouvées entre le point 9 et 11 [ici](https://githu
 les contraintes de réalisation etant l'utilisation d'une base de données mysql + le language php, nous mettrons donc en place une solution LAMP (Linux Apache Mysql Php).<br/>
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
--[ ] mettre a jour le système
+- [ ] mettre a jour le système
 - [ ] Installer APACHE et ses utilitaires
 - [ ] configurer Apache:
 1. choisir le profil apache secure pour n'ouvrir que le port 443 et y autorisé le traffic
