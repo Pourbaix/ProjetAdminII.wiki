@@ -24,6 +24,15 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 | **Sécurisation**  |  Nechifor Bogdan | Kouetcheu Brice  | Kouetcheu Brice |  Pourbaix Michaël |  Pourbaix Michaël |  Nechifor Bogdan |
 
 
+Nouvelle répartition (après le départ de BOGDAN)
+
+|   | DNS  | Services internes | VoIP  | Prototype   | Web |
+|---|---|---|---|---|---|
+| **Analyse**  | Kouetcheu Brice 2⭐ | *************  | Pourbaix Michaël 2⭐ | Pourbaix Michaël 3⭐ | Kouetcheu Brice 3⭐|
+| **Configuration**  |  Kouetcheu Brice 2⭐|  Pourbaix Michaël 3⭐ |  Kouetcheu Brice 3⭐|  Pourbaix Michaël 2⭐| *** |
+| **Documentation**  | Pourbaix Michaël 2⭐ |  Kouetcheu Brice 3⭐| Pourbaix Michaël 2⭐ |  Kouetcheu Brice 2⭐| *** |
+| **Sécurisation**  |  Kouetcheu Brice 2⭐ |  Kouetcheu Brice  2⭐ |  Pourbaix Michaël 2⭐|  Pourbaix Michaël 3⭐| *** |
+
 ## Plan de travail
 
 | Semaine  | A terminer  |
