@@ -1,5 +1,7 @@
 # Inter-Asterisk eXchange
 
+<span style="color:blue">some *blue* text</span>
+
 IAX est un protocole VoIp porduit et créé à la base pour le PBX "Asterisk".
 
 ## VoIp et Asterisk :
