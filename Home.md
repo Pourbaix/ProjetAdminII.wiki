@@ -30,8 +30,8 @@ Nouvelle répartition (après le départ de BOGDAN)
 |---|---|---|---|---|---|
 | **Analyse**  | Kouetcheu Brice 2⭐ | *************  | Pourbaix Michaël 2⭐ | Pourbaix Michaël 3⭐ | Kouetcheu Brice 3⭐|
 | **Configuration**  |  Kouetcheu Brice 2⭐|  Pourbaix Michaël 3⭐ |  Kouetcheu Brice 3⭐|  Pourbaix Michaël 2⭐| ***  2⭐|
-| **Documentation**  | Pourbaix Michaël 2⭐ |  Kouetcheu Brice 3⭐| Pourbaix Michaël 2⭐ |  Kouetcheu Brice 2⭐|  Pourbaix Michaël 3⭐|
-| **Sécurisation**  |  Kouetcheu Brice 2⭐ |  Kouetcheu Brice  2⭐ |  Pourbaix Michaël 2⭐|  Pourbaix Michaël 3⭐| Kouetcheu Brice 3⭐ |
+| **Documentation**  | Pourbaix Michaël 2⭐ |  Kouetcheu Brice 3⭐| -------- |  Kouetcheu Brice 2⭐|  Pourbaix Michaël 3⭐|
+| **Sécurisation**  |  Kouetcheu Brice 2⭐ |  ----------- |  Pourbaix Michaël 2⭐|  Pourbaix Michaël 3⭐| Kouetcheu Brice 3⭐ |
 
 ## Plan de travail
 
