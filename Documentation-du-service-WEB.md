@@ -120,7 +120,7 @@ Voilà votre serveur apache2 mis à jour ! 👍
 
 ### Procédure en cas d'ajout d'un site:
 
-Il est fort probable que l'on veuille ajouter un site sur notre serveur web. Pour cela, il va falloir ajouter des chôses dans les dossiers et fichiers de configuration d'apache.
+Il est fort probable que l'on veuille ajouter un site sur notre serveur web. Pour cela, il va falloir ajouter des choses dans les dossiers et fichiers de configuration d'apache.
 
 Étapes en cas d'ajout d'un serveur:
 
