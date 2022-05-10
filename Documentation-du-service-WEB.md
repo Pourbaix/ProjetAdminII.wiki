@@ -108,7 +108,7 @@ Server version: Apache/2.4.29 (Ubuntu)
 Server built:   2022-03-16T16:53:42
 ```
 
-2. Si vous constatez que la version est inférieure à la dernière version du logiciel et que vous souhaiter le mettre à jour, il faudra alors exécuter la commande `apt-get update apache2` qui va mettre à jour le logiciel.
+2. Si vous constatez que la version est inférieure à la dernière version du logiciel et que vous souhaiter le mettre à jour, il faudra alors exécuter la commande `apt-get upgrade apache2` qui va mettre à jour le logiciel.
 
 3. Une fois apache2 mis à jour, il faut relancer le processus, car la mise à jour d'apache2 arrête automatiquement les processus liés. Pour ce faire, rien de plus simple, il suffit d'effectuer cette commande:
 
