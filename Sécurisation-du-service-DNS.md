@@ -1,6 +1,17 @@
 * Identification des risques
+Les principales types d'attaques auxquelles s'exposent les serveurs DNS sont:
 
-* Contre-mesures contrant les risques identifiés
+
+1. **DNS Cache Poisoning** :Cette attaque vise a acheminer les utilisateurs vers des sites frauduleux. Par exemple, un utilisateur tape « gmail.com » dans un navigateur Web avec pour objectif d’aller consulter sa boîte email, Le DNS ayant été empoisonné, ce n’est pas la page gmail.com qui s’affiche mais une page frauduleuse choisie par l’attaquant. C'est donc une opportunité parfaite pour les attaquants de soutirer des informations sensibles telles que des mots de passes ou encore des informations bancaires.
+
+1. **Attaques DNS Flood** Un seul botnet aurait une capacité suffisante pour rendre inutile un serveur DNS normal. un attaquant crée un botnet avec de nombreux ordinateurs zombies. Chaque zombie est programmé pour envoyer plusieurs demandes d'accès à des ressources  web connues par le serveur DNS; l'idée étant de saturer ce dernier de requêtes afin qu'il ne puisse plus fonctionner
+
+1. **Le spoofing** L'attaquant se met entre l'utilisateur effectuant une requête et le serveur. l'idée c'est de récupérer le numéro d’identification de la requête DNS. l'attaquant pourra donc envoyer au client une réponse erronée. Cela causera le fait que le client utilisera l’IP du pirate.
+
+** Contre-mesures contrant les risques identifiés
+pour
+
+
 
 * Choix des contre-mesures et justification.
 
