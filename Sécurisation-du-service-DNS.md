@@ -9,7 +9,9 @@ Les principales types d'attaques auxquelles s'exposent les serveurs DNS sont:
 1. **Le spoofing** L'attaquant se met entre l'utilisateur effectuant une requête et le serveur. l'idée c'est de récupérer le numéro d’identification de la requête DNS. l'attaquant pourra donc envoyer au client une réponse erronée. Cela causera le fait que le client utilisera l’IP du pirate.
 
 ** Contre-mesures contrant les risques identifiés
-pour
+
+parmi les méthodes permettant de se prémunir contre une attaque de type cache poisoning, nous avons la mise a jour régulière du programme, la reduction 
+
 
 
 
