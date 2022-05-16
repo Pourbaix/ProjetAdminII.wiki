@@ -19,7 +19,11 @@ pour lutter contre les attaques de type DNS flood, il est impératif de mettre e
 
 * Choix des contre-mesures et justification.
 L'une des premières contre mesures mise en place est la mise à jour de notre système.
-``` 
+``` RUN apt-get update \
+  && apt-get install -y \
+  bind9 \
+  bind9utils \
+  bind9-doc 
 ```
 
 **   Deuxiement etant donnée que nous ne dispo
