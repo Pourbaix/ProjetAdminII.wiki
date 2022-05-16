@@ -25,7 +25,7 @@ Nous savons que certaines choses changeront entre notre réseau et celui du clie
 # Schéma du prototype :
 
 
-![DiagramProto drawio](https://user-images.githubusercontent.com/71372371/160089983-a6f9598e-7335-460e-974c-ea87e4ac449e.png)
+![Schéma réseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
 
 
 # Explication du schéma :
