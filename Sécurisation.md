@@ -21,7 +21,20 @@ Pour mettre en place Fail-2-Ban c'est très simple:
 -   Activer fail2ban avec la commande `service fail2ban enable` et lancer le avec celle-ci: `service fail2ban start`.
 -   Il y a également possibilité de changer les paramètres de ce service dans `/etc/fail2ban/jail.conf`. Ci jamais des changements sont effectués, il faut relancer le service avec la commande `service fail2ban restart`.
 
-Si vous souhaiter évaluer l'efficacité de fail2ban il y a moyen de voire le nombre d'adresses bannies pour le ssh par exemple avec la commande `fail2ban-client status sshd` et également d'avoir un rapport détaillé dans le fichier `/var/log/fail2.log`.
+Si vous souhaiter évaluer l'efficacité de fail2ban il y a moyen de voire le nombre d'adresses bannies pour le ssh par exemple avec la commande `fail2ban-client status sshd` et également d'avoir un rapport détaillé dans le fichier `/var/log/fail2.log`. 
+Voici un exemple de rapport de fail2ban:
+
+```
+Status for the jail: sshd
+|- Filter
+|  |- Currently failed: 3
+|  |- Total failed:     246982
+|  `- File list:        /var/log/auth.log
+`- Actions
+   |- Currently banned: 2
+   |- Total banned:     37515
+   `- Banned IP list:   177.207.207.172 112.198.27.40`
+```
 
 ### _SSH:_
 
