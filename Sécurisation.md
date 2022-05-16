@@ -68,15 +68,20 @@ Pour les clés SSH, si un échange doit se faire, il se fait par clé usb afin d
 
 ### - [1](https://www.transip.eu/knowledgebase/entry/450-vps-security/):
 
-Titre: 
+Titre: VPS security
 
+Auteur: transIp
+
+Date de création: ?
+
+Date de consultation: 12/05/2022
 
 ### - [2](https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands):
 
-Titre:
+Titre: UFW Essentials: Common Firewall Rules and Commands
 
-Auteur:
+Auteur: Mitchell Anicas et Erika Heidi
 
-Date de création: 
+Date de création: 20 Août 2015
 
-Date de consultation: 
+Date de consultation: 12/05/2022
