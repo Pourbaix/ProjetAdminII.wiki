@@ -7,7 +7,7 @@ En utilisant des VPS pour simuler notre réseau d'entreprise, il y a quelque ris
 1. **Attaque par bruteforce ou par dictionnaire:**<br>L'attaque type bruteforce est très répendue et est assez simple à mettre en oeuvre. Le principe est d'essayer un maximum de possibilités pour le mot de passe du VPS en se connectant pour arriver à avoir accès à ce dernier. Cette technique est longue mais peut s'avérée plutôt efficace avec le temps.<br>L'attaque par dictionnaire est plus subtile mais peut s'avérée plus efficace. Le principe est qu'au lieux d'essayer toutes les possibilités, on va utiliser des mots ou des combinaisons de mots qui existent. Cette technique est plus efficace dans le cas ou le mot de passe s'avère être une phrase ou un mot qui existe.
 2. **Attaque DoS (Attaque par déni de service)**:<br>
    Le principe est asser simple, il sagit d'inonder le vps de demande de connection à fin de le rendre innaccessible et inutilisable.
-3. **Utilisation du nmap pour envoyer des données sur des ports sensibles**:<br>Le nmap permet à l'attaquant de découvrir les ports qui sont ouverts sur notre vps et donc de pouvoir plus facilement cibler un service en particulier.
+3. **Utilisation du nmap pour ensuite envoyer des données sur des ports sensibles**:<br>Le nmap permet à l'attaquant de découvrir les ports qui sont ouverts sur notre vps et donc de pouvoir plus facilement cibler un service en particulier.
 
 ## Contres-mesures et bonnes pratiques:
 
@@ -21,7 +21,8 @@ Pour mettre en place Fail-2-Ban c'est très simple:
 -   Activer fail2ban avec la commande `service fail2ban enable` et lancer le avec celle-ci: `service fail2ban start`.
 -   Il y a également possibilité de changer les paramètres de ce service dans `/etc/fail2ban/jail.conf`. Ci jamais des changements sont effectués, il faut relancer le service avec la commande `service fail2ban restart`.
 
-Si vous souhaiter évaluer l'efficacité de fail2ban il y a moyen de voire le nombre d'adresses bannies pour le ssh par exemple avec la commande `fail2ban-client status sshd` et également d'avoir un rapport détaillé dans le fichier `/var/log/fail2.log`. 
+Si vous souhaiter évaluer l'efficacité de fail2ban il y a moyen de voire le nombre d'adresses bannies, pour le ssh par exemple, avec la commande `fail2ban-client status sshd` et également d'avoir un rapport détaillé dans le fichier `/var/log/fail2.log`.
+
 Voici un exemple de rapport de fail2ban:
 
 ```
@@ -46,10 +47,22 @@ Pour SSH plusieurs chôses sont recommandées:
 
 ### _Firewall:_
 
-Il est nécessaire de n'exposé que les ports utiles aux bon fonctionnements des services et cela est possible grâce au firewall. Il est également posssible de restreindre, pour les ports exposés, les adresses IP qui peuvent y accéder.
+Il est nécessaire de n'exposer que les ports utiles aux bon fonctionnements des services et cela est possible grâce au firewall. Il est également posssible de restreindre, pour les ports exposés, les adresses IP qui peuvent y accéder.
 
-Par exemple pour le SSH, une fois le port changé, il faut également régler le firewall pour que uniquement l'adresse ip de l'administrateur puisse accéder au port. Comme cela la commande nmap ne détectera plus le port depuis les autres machines.
-On peut appliquer cette méthode pour n'importe quel port.
-Voici comment procéder:
+1. **Vérifier si le firewall est actif:**<br>Pour cela il suffit de taper la commande `sudo ufw status`. Si cette dernière retourne le message suivant: `Status: inactive` , c'est qu'il vous faut activer le firewall avec la commande `sudo ufw enable`.
+
+2. La première bonne pratique avec le firewall est de bloquer tous les ports non utilisés. Pour ce faire il faut d'abord lister les ports exposé avec la commande `netstat -nltp`. Ensuite si on observer des ports correspondant à des processus dont on a pas besion, il est possible de les bloquer avec la commande `ufw deny + n°port`
+
+3. Ensuite, on peut également préciser des adresses ip qui sont permises pour un certain port. Par exemple, si on sait que le port ssh ne sera accédé que par l'administrateur, on peut appliquer un 'filtre' pour autoriser uniquement son adresse IP sur ce port. Pour effectuer cette manipulation il faut utiliser la commande `ufw allow from + addr que l'on accepte + to port 22`
+
+### **/!\ Gestion des secrets (mots de passe, clés, etc):**
+
+Pour la gestion des données sensibles comme les mots de passes ou les clés, il faut impérativement les garder hors des environement publiques qui sont sur internet comme github par exemple.
+
+Néanmoins, il faut que l'on puisse les utiliser lors de l'initialisation de conteneur docker avec les dockerfiles par exemple, il y a donc moyen de mettre en place un système de fichier d'environnement.
+
+Pour les clés SSH, si un échange doit se faire, il se fait par clé usb afin de maximiser la sécurité lors de la transmition de la clé privée.
 
 https://www.transip.eu/knowledgebase/entry/450-vps-security/
+
+https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands
