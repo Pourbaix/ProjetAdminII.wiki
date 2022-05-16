@@ -63,6 +63,20 @@ Néanmoins, il faut que l'on puisse les utiliser lors de l'initialisation de con
 
 Pour les clés SSH, si un échange doit se faire, il se fait par clé usb afin de maximiser la sécurité lors de la transmition de la clé privée.
 
-https://www.transip.eu/knowledgebase/entry/450-vps-security/
 
-https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands
+## Bibliographie:
+
+### - [1](https://www.transip.eu/knowledgebase/entry/450-vps-security/):
+
+Titre: 
+
+
+### - [2](https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands):
+
+Titre:
+
+Auteur:
+
+Date de création: 
+
+Date de consultation: 
