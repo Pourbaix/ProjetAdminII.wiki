@@ -20,7 +20,7 @@ Suite à une réflexion sur la structure de notre prototype, nous sommes conscie
 Nous savons que certaines choses changeront entre notre réseau et celui du client: 
 
 - Dans notre réseau de VPS, tout est « virtuel », stocké sur des conteneurs docker et ce n’est donc pas exactement la même chose que d’avoir des vraies configurations sur un vrai serveur physique. Les adresses IP notemmant changerons car chaque service aura une adresse propre dans le réseau d'entreprise, 
-- La transposabilité de notre prototype peut cependant être envisagée car chaque service et ses configurations seront stocké dans un conteneur qu’ils leurs est propre.
+- Un exemple très concret se présente avec le service DNS externe par exemple. En effet, les fichiers de configs doivent êtres modifiés pour que la résolution DNS fonctionne correctement dans l'entreprise.
 
 # Schéma du prototype :
 
