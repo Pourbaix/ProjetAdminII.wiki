@@ -18,7 +18,9 @@ pour lutter contre les attaques de type DNS flood, il est impératif de mettre e
 
 
 * Choix des contre-mesures et justification.
-L'une des premieres contre mesures mise en place est l'utilisation de
+L'une des premières contre mesures mise en place est la mise à jour de notre système.
+
+**   Deuxiement etant donnée que nous ne dispo
 
 
 * Identification des risques résiduels (non-couverts par des contre-mesures)
