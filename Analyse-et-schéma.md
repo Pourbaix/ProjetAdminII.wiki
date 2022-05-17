@@ -6,8 +6,7 @@
 
 # Schéma du prototype :
 
-![ProtoSchéma drawio](https://user-images.githubusercontent.com/71372371/168785612-8367ac46-e61c-4b2f-a24b-2428d95b06ac.png)
-
+![ProtoSchéma drawio](https://user-images.githubusercontent.com/71372371/168826881-9d645e76-d289-41b7-a954-4f4fc89ba199.png)
 
 # Explication du schéma :
 
