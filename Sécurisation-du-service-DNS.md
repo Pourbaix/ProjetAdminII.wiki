@@ -1,4 +1,4 @@
-* Identification des risques
+#  Identification des risques
 Les principales types d'attaques auxquelles s'exposent les serveurs DNS sont:
 
 
@@ -8,7 +8,7 @@ Les principales types d'attaques auxquelles s'exposent les serveurs DNS sont:
 
 1. **Le spoofing** L'attaquant se met entre l'utilisateur effectuant une requête et le serveur. l'idée c'est de récupérer le numéro d’identification de la requête DNS. l'attaquant pourra donc envoyer au client une réponse erronée. Cela causera le fait que le client utilisera l’IP du pirate.
 
-** Contre-mesures contrant les risques identifiés
+#  Contre-mesures contrant les risques identifiés
 
 parmi les méthodes permettant de se prémunir contre une attaque de type cache poisoning, nous avons la mise a jour régulière du programme, la réduction des temps TTL et la suppression régulière des caches DNS des machines locales et des systèmes réseau.
 
@@ -26,7 +26,22 @@ L'une des premières contre mesures mise en place est la mise à jour de notre s
   bind9-doc 
 ```
 
-**   Deuxiement etant donnée que nous ne dispo
+**   Deuxiement etant donnée que nous ne disposons pas d'un serveur secondaire, nous allons bloquer tout transfert de zone vers un autre serveur
+```
+allow-transfer {
+		none;
+	};
 
 
-* Identification des risques résiduels (non-couverts par des contre-mesures)
+```
+
+* Comme mentionné plus haut, nous allons également mettre en place le DNSSEC grâce aux instructions suivantes:
+```
+dnssec-enable yes;
+dnssec-validation auto;
+
+```
+
+
+
+* Identification des risques résiduels (non couverts par des contre-mesures)
