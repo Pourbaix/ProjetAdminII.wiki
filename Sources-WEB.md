@@ -30,4 +30,43 @@
 - Date: ? derniere modif => 15/02/2022
 - Consulté le: 20/04/2022
 
+### - 5 https://www.globalsign.com/fr/blog/les-plus-grandes-menaces-pour-la-securite-web-surveiller-en-2021
+
+- Titre: Les plus grandes menaces pour la securité web en 2021
+- Auteur: kaarle varkki
+- Date: ? derniere modif => 11/05/2021
+- Consulté le: 16/05/2022
+
+### - 6 https://www.kaspersky.fr/resource-center/definitions/what-is-a-cross-site-scripting-attack
+
+- Titre: what is cross site scripting attack
+- Auteur: kaperski
+- Date: ? derniere modif => 
+- Consulté le: 16/05/2022
+
+### - 7 https://www.imperva.com/learn/application-security/website-defacement-attack/
+
+- Titre: website defacement attack
+- Auteur: bruce lynch
+- Date: ? derniere modif => 14/04/2022
+- Consulté le: 16/05/2022
+
+
+### - 8 https://cloudsecurityalliance.org/blog/2021/06/04/7-simple-but-effective-tactics-to-protect-your-website-against-ddos-attacks-in-2021/
+
+- Titre: 7 simple but effective tactics to protect your website against ddos attacks in 2021
+- Auteur: 
+- Date: ? derniere modif => 06/04/2021
+- Consulté le: 16/05/2022
+
+### - 9 https://owasp.org/www-community/attacks/xss/
+
+- Titre: attacks xss
+- Auteur: kirstens
+- Date: ? derniere modif => 
+- Consulté le: 16/05/2022
+
+
+
+
 
