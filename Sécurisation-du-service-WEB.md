@@ -4,4 +4,4 @@ parmi les types d'attaques auxquelles s'exposent un serveur web, nous pouvons ci
 
 *l'injection SQL: C'est un type d'attaques sur une application web qui permet à un attaquant d'insérer des instructions SQL malveillantes pouvant potentiellement accéder a des données sensibles dans la base de données ou tout simplement supprimer les données déjà présentes.
 
-*les attaques DDoS: ce type d'attaques consiste à rendre indisponible un serveur web en le surchargeant, soit par un grand nombre de sessions, ou de requête sur ce dernier. Ici il 
+*les attaques DDoS: ce type d'attaques consiste à rendre indisponible un serveur web en le surchargeant, soit par un grand nombre de sessions, ou de requêtes sur ce dernier. les attaquants mettent en place des botnets qui sont de vastes reseaux d'ordinateurs dit "zombie"
