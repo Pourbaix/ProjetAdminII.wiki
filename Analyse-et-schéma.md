@@ -1,8 +1,11 @@
 # Modélisation du réseau
-# Schéma du prototype :
+# Schéma du réseau :
 
 
 ![Schéma réseaux](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/infrastruture%20reseaux.png)
+
+# Schéma du prototype :
+
 
 
 # Explication du schéma :
