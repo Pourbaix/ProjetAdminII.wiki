@@ -12,7 +12,7 @@ Suite à une réflexion sur la structure de notre prototype, nous sommes conscie
 
 ### Désavantages :
 
-- Il est bien entendu toujours plus réaliste de travailler sur des serveurs que sur des VPS, et le portage entre ces derniers peut poser quelques soucis.
+- Il est bien entendu toujours plus réaliste de travailler sur des serveurs que sur des VPS, et le portage entre ces derniers peut poser quelques soucis. Notamment au niveau de l'adressage IP et de la résolution DNS qui doit être changée lors du portage.
 - Un VPS ne pourra pas simuler toute l’entreprise. En effet, ses performances s’en verrai très affectées. Il est donc nécessaire de répartir les tâches entre les 3 VPS fournis à notre groupe.
 
 ### Les  configurations produites par notre prototypage seront-elles directement transposables ? 
