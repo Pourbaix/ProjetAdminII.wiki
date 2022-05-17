@@ -48,9 +48,9 @@ Il contient tous les serveurs de la zone interne et s'est vu attribuer le résea
 
 On y retrouve:
 - Le SOA interne => 192.168.1.1, qui écoute sur le port 53 TCP et UDP.
-- Le serveur samba => 192.168.1.2, qui écoute sur le port 139 et 445 en TCP et UDP.
-- Le Résolveur => 192.168.1.4, qui écoute également sur le port 53 TCP et UDP.
-- Une base de données => 192.168.1.
+- Le serveur samba => 192.168.1.4, qui écoute sur le port 139 et 445 en TCP et UDP.
+- Le Résolveur => 192.168.1.3, qui écoute également sur le port 53 TCP et UDP.
+- Une base de données => 192.168.1.2
 
 ### - VPS 3:
 
