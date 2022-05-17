@@ -6,6 +6,7 @@
 
 # Schéma du prototype :
 
+![ProtoSchéma drawio](https://user-images.githubusercontent.com/71372371/168785612-8367ac46-e61c-4b2f-a24b-2428d95b06ac.png)
 
 
 # Explication du schéma :
@@ -41,10 +42,6 @@ Géré par le **VPS 2**, cette zone contient:
 Nous avons définit un plan d'adressage assez simple pour nos trois subdivision (et donc nos trois VPS).
 
 ### Plan d'adressage:
-
-
-![DiagramProtoIP drawio](https://user-images.githubusercontent.com/71372371/160097044-95bb306d-6b46-426d-99ea-cc4654e8b7cb.png)
-
 
 ### - VPS 1:
 
