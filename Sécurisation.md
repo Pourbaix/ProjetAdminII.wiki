@@ -42,7 +42,7 @@ Status for the jail: sshd
 Pour SSH plusieurs chôses sont recommandées:
 
 1. **_Changer le port par défaut:_**[1](https://github.com/Pourbaix/ProjetAdminII/wiki/S%C3%A9curisation/_edit#bibliographie) Le port 22 pour ssh est bien connu, il est donc conseillé de le modifier pour rendre le travail des attaquants un peu plus complexe:<br><br>Pour ce la il suffit d'effectuer les manipulations suivantes:<br>- Il faut premièrement allez dans le fichier de configuration de SSH qui se trouve ici: `/etc/ssh/sshd_config`.<br>- Ensuite, il faut changer le port à la ligne `Port` qui devrait normalement être à la valeur 22, il vaut donc mieux le mettre à un autre port non-réservé comme le 47592 par exemple.<br>- Il faut finalement redémarrer le service ssh avec la commande `systemctl restart ssh` (ou si systemctl n'est pas installé: `service ssh restart`).<br><br>
-2. **_Utiliser des clés ssh pour se connecter:_** Ce système est beaucoup plus sécurisant que celui du mot de passe. Le fonctionnement est plutôt simple mais extrêmement efficace pour sécuriser l'accès au VPS. Pour ce faire, il suffit de générer des paires de clés sur le vps (avec la commande `ssh keygen`) et de copier la clé privée sur votre ordinateur. En suite il faudra utiliser cette clé à chaque fois que l'on se connectera en ssh.<br><br>
+2. **_Utiliser des clés ssh pour se connecter:_** [3](https://github.com/Pourbaix/ProjetAdminII/wiki/S%C3%A9curisation/_edit#bibliographie)Ce système est beaucoup plus sécurisant que celui du mot de passe. Le fonctionnement est plutôt simple mais extrêmement efficace pour sécuriser l'accès au VPS. Pour ce faire, il suffit de générer des paires de clés sur le vps (avec la commande `ssh keygen`) et de copier la clé privée sur votre ordinateur. En suite il faudra utiliser cette clé à chaque fois que l'on se connectera en ssh.<br><br>
 3. **_Restreindre l'accès root via ssh:_** En effet, si une personne mal intentionnée venait à réussir à entrer dans le VPS il n'aura pas les droits de Root ce qui limitera l'impacte de l'intrusion. Pour cela rendez-vous dans le fichier `/etc/ssh/sshd_config` et il faut modifier la ligne suivante comme indiqué: `PermitRootLogin no`. Ensuite il est préférable de relancer ssh avec la commande `systemctl restart ssh` (ou si systemctl n'est pas installé: `service ssh restart`).<br><br>
 
 ### _Firewall:_
@@ -85,3 +85,13 @@ Auteur: Mitchell Anicas et Erika Heidi
 Date de création: 20 Août 2015
 
 Date de consultation: 12/05/2022
+
+### - [3](https://www.cyberciti.biz/faq/how-to-set-up-ssh-keys-on-linux-unix/)
+
+Titre: How To Set up SSH Keys on a Linux / Unix System
+
+Auteur: Vivek Gite
+
+Date de création: 22 mars 2022
+
+Sate de consultation: 13/05/2022
