@@ -24,6 +24,19 @@ Lors de la configuration d'un service, beaucoup d'étapes sont à prendre en com
 
 ![SchémaCycleDev drawio](https://user-images.githubusercontent.com/71372371/169067048-1b0396de-8dde-4503-949d-cc48c8a15998.png)
 
+Différentes étapes:
+
+1. Modification ou création d'un fichier de configuration pour n'importe quel service. Le membre du groupe sauvegarde juste son travail dans le dossier conrespondant au service.
+
+2. Création de l'image sur base du Dockerfile. Le membre du groupe crée l'image grace à la commande `docker build` à partir dur Dockerfile. Si il a créé un nouveau fichier il faut qu'il ajoute des directives dans le Dockerfile pour que la nouvelle image créée utilise son nouveau fichier de configuration.
+
+3. Conteneurisation de l'image créée grâce à la commande `docker run` ou via l'interface graphique de Docker Desktop. Après avoir créé le conteneur on peut tester si la configuration fonctionne correctement. Si c'est le cas, on peut passer à l'étape suivante sinon on peut revenir au point 1 et recommencer. 
+
+4. Mise en ligne de l'image sur DockerHub avec la commande `docker push`. Une fois l'image mise en ligne, elle est accessible partout sur internet.
+
+5. On télécharge l'image, précédemment pushée, depuis DockerHub. 
+
+6. Finallement, on peut éxecuter l'image dans un conteneur avec la même commande qu'au point 3: `docker run`.
 
 # Etat d'avancement et de fonctionnement du prototype par services
 
