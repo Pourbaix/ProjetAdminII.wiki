@@ -67,17 +67,3 @@ Voici pour chaque service, le niveau d'avancement:
 - Documentation: **En cours** ❌ 
 - Sécurisation: **En cours** ❌ 
 
-# Organisation du travail
-
-Description du mode de fonctionnement 
-
-## Bilan 1 au XX/XX 
-
-Qu'est ce qui fonctionne dans notre méthode de travail?  Qu'est ce qui ne fonctionne pas?  Que modifie-t'on pour la suite
-
-## Bilan 2 au XX/XX 
-
-Qu'est ce qui fonctionne?  Qu'est ce qui ne fonctionne pas?  Les mesures prises la dernière fois sont-elles efficaces?  Que modifie-t'on pour la suite
-
-Etc.  
-
