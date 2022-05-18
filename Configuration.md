@@ -2,7 +2,7 @@
 
 ## Convention pour l'organisation des fichiers dans le repository:
 
-Pour garantir une certaine facilité de navigation dans les fichiers de notre GitHub, nous avons créé une structure de dossiers assez intuitive. En effet, dans notre répository, on peut trouver un dossier pour chaque service. Cela rend la navigation plus simple quand on cherche un certain fichier de configuration, il suffit alors d'aller dans le dossier concernant le fichier recherché et dans la plupart des cas, il est trouvé très rapidement. 
+Pour garantir une certaine facilité de navigation dans les fichiers de notre GitHub, nous avons créé une structure de dossiers assez intuitive. En effet, dans notre répository, on peut trouver un dossier pour chaque service. Cela rend la navigation plus simple quand on cherche un certain fichier de configuration, il suffit alors d'aller dans le dossier concernant le service du fichier recherché et dans la plupart des cas, il est trouvé très rapidement. 
 
 Cependant, pour certain service (les plus imposant généralement), nous avons dû ajouter des sous-dossiers pour faciliter la recherche des fichiers. Prenons pour exemple le dossier `SERVICE INTERNE`. Ce service contient énormément de sous-services comme du partage de fichier, de la résolution de nom, un SOA et une DB. Si nous avions mis tous les fichiers de ces sous-services dans un seul et même dossier se serai la paguaille. C'est pour cela que nous avons créé des sous-dossiers dans le cas des plus gros services comme le service interne.
 
