@@ -22,6 +22,7 @@ Explication + schéma de toutes les étapes depuis l'édition d'un fichier de co
 
 Lors de la configuration d'un service, beaucoup d'étapes sont à prendre en compte. Voici comment nous passons d'un fichier de configuration à un service déployé sur le VPS:
 
+![SchémaCycleDev drawio](https://user-images.githubusercontent.com/71372371/169067048-1b0396de-8dde-4503-949d-cc48c8a15998.png)
 
 
 # Etat d'avancement et de fonctionnement du prototype par services
