@@ -38,6 +38,8 @@ Différentes étapes:
 
 6. Finallement, on peut éxecuter l'image dans un conteneur avec la même commande qu'au point 3: `docker run`.
 
+Nous utilisons donc les Dockerfiles pour faciliter la configuration des services grâce à l'automatisation de la création des images. Cela permet de repartir d'une image "saine" assez simplement.
+
 # Etat d'avancement et de fonctionnement du prototype par services
 
 Voici pour chaque service, le niveau d'avancement:
