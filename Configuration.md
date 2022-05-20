@@ -4,16 +4,16 @@
 
 Pour garantir une certaine facilité de navigation dans les fichiers de notre GitHub, nous avons créé une structure de dossiers assez intuitive. En effet, dans notre répository, on peut trouver un dossier pour chaque service. Cela rend la navigation plus simple quand on cherche un certain fichier de configuration, il suffit alors d'aller dans le dossier concernant le service du fichier recherché et dans la plupart des cas, il est trouvé très rapidement. 
 
-Cependant, pour certain service (les plus imposant généralement), nous avons dû ajouter des sous-dossiers pour faciliter la recherche des fichiers. Prenons pour exemple le dossier `SERVICE INTERNE`. Ce service contient énormément de sous-services comme du partage de fichier, de la résolution de nom, un SOA et une DB. Si nous avions mis tous les fichiers de ces sous-services dans un seul et même dossier se serai la paguaille. C'est pour cela que nous avons créé des sous-dossiers dans le cas des plus gros services comme le service interne.
+Cependant, pour certains services (les plus imposants généralement), nous avons dû ajouter des sous-dossiers pour faciliter la recherche des fichiers. Prenons pour exemple le dossier `SERVICE INTERNE`. Ce service contient énormément de sous-services comme du partage de fichiers, de la résolution de nom, un SOA et une DB. Si nous avions mis tous les fichiers de ces sous-services dans un seul et même dossier se serait la pagaille. C'est pour cela que nous avons créé des sous-dossiers dans le cas des plus gros services comme le service interne.
 
-Dernièrement, cette organisation permet aussi de facilité la localisation des Dockerfile. En effet, ceux-ci sont stocké à la racine du dossier concernant leur service.
+Dernièrement, cette organisation permet aussi de faciliter la localisation des Dockerfile. En effet, ceux-ci sont stockés à la racine du dossier concernant leur service.
 
 ## Convention pour les fichiers de configuration des services:
 
 Lors de la configuration des services, on essaye de respecter des conventions quand on crée ou édite des fichiers:
 
-1. Commenter les fichiers de configuration pour que augmenter leurs compréhension.
-2. Donner des noms logique et compréhensif aux fichiers (quand il n'y a pas de nomenclature pour ces derniers => noms des fichiers de zones DNS ou sites web).
+1. Commenter les fichiers de configuration pour augmenter leurs compréhension.
+2. Donner des noms logiques et compréhensifs aux fichiers (quand il n'y a pas de nomenclature pour ces derniers => noms des fichiers de zones DNS ou sites web).
 3. Aérer et bien indenter le code.
 
 # Workflow de développement
@@ -26,7 +26,7 @@ Lors de la configuration d'un service, beaucoup d'étapes sont à prendre en com
 
 Différentes étapes:
 
-1. Modification ou création d'un fichier de configuration pour n'importe quel service. Le membre du groupe sauvegarde juste son travail dans le dossier conrespondant au service.
+1. Modification ou création d'un fichier de configuration pour n'importe quel service. Le membre du groupe sauvegarde juste son travail dans le dossier correspondant au service.
 
 2. Création de l'image sur base du Dockerfile. Le membre du groupe crée l'image grace à la commande `docker build` à partir dur Dockerfile. Si il a créé un nouveau fichier il faut qu'il ajoute des directives dans le Dockerfile pour que la nouvelle image créée utilise son nouveau fichier de configuration.
 
