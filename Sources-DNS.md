@@ -24,11 +24,19 @@
 - Consulté le: 20/3/2022
 
 
-### - 4 https://serverspace.io/support/help/configure-bind9-dns-server-on-ubuntu/
+### - 4 https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/
 
-- Titre: How to Configure BIND9 DNS Server on Ubuntu 20.04
-- Auteur: Joe Harris
-- Date: 15 septembre 2020
-- Consulté le: 20/3/2022
+- Titre: 3 attaques dns les plus courantes
+- Auteur: christophe gerard
+- Date: 06 septembre 2017
+- Consulté le: 10/05/2022
+
+
+### - 5 https://www.ionos.fr/digitalguide/serveur/securite/dns-sp
+
+- Titre: DNS Spoofing : fonctionnement et protection
+- Auteur: ionos
+- Date: 12 octobre 2020
+- Consulté le: 10/05/2022
 
 
