@@ -35,13 +35,32 @@ allow-transfer {
 
 ```
 
-* Comme mentionné plus haut, nous allons également mettre en place le DNSSEC grâce aux instructions suivantes:
+* Comme mentionné plus haut, nous allons également mettre en place le DNSSEC grâce en ajoutant les instructions suivantes dans notre fichier de configuration named.conf:
 ```
 dnssec-enable yes;
 dnssec-validation auto;
 
 ```
+* on va ensuite generer 02 clés
+1. Key Signing Key(KSK)
+```dnssec-keygen -a RSASHA256 -b 2048 -f KSK l2-5.ephec-ti.be
+```
+2. Zone Signing Key(ZSK)
+```
+dnssec-keygen -a RSASHA256 -b 1280 l2-5.ephec-ti.be
+```
+* On crée un chemin vers les différentes clés dans le fichier de zone grâce a la directive
+```
+$include "CHEMIN VERS LA CLE KSK"
+$include "CHEMIN VERS LA CLE ZSK"
+```
 
+on enfin on signe la zone avec la commande suivante:
+```
+dnssec-signzone -o l2-5.ephec-ti.be -N INCREMENT -t -k KSK_KEY /etc/bind/l2-5.ephec-ti.be ZSK_KEY
 
+```
+La commande ci dessus gênera un nouveau fichier de zone signé sous la forme NOM_FICHIER.signed. Pour fichier on ira  le référencer dans le fichier de configuration named.conf
 
-* Identification des risques résiduels (non couverts par des contre-mesures)
+## Apercu des resultats
+
