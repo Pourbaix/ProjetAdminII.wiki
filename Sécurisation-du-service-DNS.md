@@ -2,15 +2,15 @@
 Les principales types d'attaques auxquelles s'exposent les serveurs DNS sont:
 
 
-1. **DNS Cache Poisoning** :Cette attaque vise a acheminer les utilisateurs vers des sites frauduleux. Par exemple, un utilisateur tape « gmail.com » dans un navigateur Web avec pour objectif d’aller consulter sa boîte email, Le DNS ayant été empoisonné, ce n’est pas la page gmail.com qui s’affiche mais une page frauduleuse choisie par l’attaquant. C'est donc une opportunité parfaite pour les attaquants de soutirer des informations sensibles telles que des mots de passes ou encore des informations bancaires.
+1. **DNS Cache Poisoning** :Cette attaque vise a acheminer les utilisateurs vers des sites frauduleux. Par exemple, un utilisateur tape « gmail.com » dans un navigateur Web avec pour objectif d’aller consulter sa boîte email, Le DNS ayant été empoisonné, ce n’est pas la page gmail.com qui s’affiche mais une page frauduleuse choisie par l’attaquant. C'est donc une opportunité parfaite pour les attaquants de soutirer des informations sensibles telles que des mots de passes ou encore des informations bancaires.[[4]](https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/)
 
-1. **Attaques DNS Flood** Un seul botnet aurait une capacité suffisante pour rendre inutile un serveur DNS normal. un attaquant crée un botnet avec de nombreux ordinateurs zombies. Chaque zombie est programmé pour envoyer plusieurs demandes d'accès à des ressources  web connues par le serveur DNS; l'idée étant de saturer ce dernier de requêtes afin qu'il ne puisse plus fonctionner
+1. **Attaques DNS Flood** Un seul botnet aurait une capacité suffisante pour rendre inutile un serveur DNS normal. un attaquant crée un botnet avec de nombreux ordinateurs zombies. Chaque zombie est programmé pour envoyer plusieurs demandes d'accès à des ressources  web connues par le serveur DNS; l'idée étant de saturer ce dernier de requêtes afin qu'il ne puisse plus fonctionner.[[5]](https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/)
 
-1. **Le spoofing** L'attaquant se met entre l'utilisateur effectuant une requête et le serveur. l'idée c'est de récupérer le numéro d’identification de la requête DNS. l'attaquant pourra donc envoyer au client une réponse erronée. Cela causera le fait que le client utilisera l’IP du pirate.
+1. **Le spoofing** L'attaquant se met entre l'utilisateur effectuant une requête et le serveur. l'idée c'est de récupérer le numéro d’identification de la requête DNS. l'attaquant pourra donc envoyer au client une réponse erronée. Cela causera le fait que le client utilisera l’IP du pirate. [[4]](https://www.ionos.fr/digitalguide/serveur/securite/dns-spoofing/)
 
 #  Contre-mesures contrant les risques identifiés
 
-* parmi les méthodes permettant de se prémunir contre une attaque de type cache poisoning, nous avons la mise a jour régulière du programme, la réduction des temps TTL et la suppression régulière des caches DNS des machines locales et des systèmes réseau.
+* parmi les méthodes permettant de se prémunir contre une attaque de type cache poisoning, nous avons la mise a jour régulière du programme, la réduction des temps TTL et la suppression régulière des caches DNS des machines locales et des systèmes réseau.[[4]](https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/)
 
 * pour lutter contre les attaques de type DNS flood, il est impératif de mettre en place DNSSEC qui est un protocole de sécurisation du DNS par authentification des serveurs. Le protocole crée une signature cryptographique unique stockée avec vos autres enregistrements DNS. il permet aussi de diminuer les risque d'attaques de type dns spoofing
 
