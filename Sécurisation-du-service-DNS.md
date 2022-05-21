@@ -10,14 +10,14 @@ Les principales types d'attaques auxquelles s'exposent les serveurs DNS sont:
 
 #  Contre-mesures contrant les risques identifiés
 
-parmi les méthodes permettant de se prémunir contre une attaque de type cache poisoning, nous avons la mise a jour régulière du programme, la réduction des temps TTL et la suppression régulière des caches DNS des machines locales et des systèmes réseau.
+* parmi les méthodes permettant de se prémunir contre une attaque de type cache poisoning, nous avons la mise a jour régulière du programme, la réduction des temps TTL et la suppression régulière des caches DNS des machines locales et des systèmes réseau.
 
-pour lutter contre les attaques de type DNS flood, il est impératif de mettre en place DNSSEC qui est un protocole de sécurisation du DNS par authentification des serveurs. Le protocole crée une signature cryptographique unique stockée avec vos autres enregistrements DNS. il permet aussi de diminuer les risque d'attaques de type dns spoofing
-
-
+* pour lutter contre les attaques de type DNS flood, il est impératif de mettre en place DNSSEC qui est un protocole de sécurisation du DNS par authentification des serveurs. Le protocole crée une signature cryptographique unique stockée avec vos autres enregistrements DNS. il permet aussi de diminuer les risque d'attaques de type dns spoofing
 
 
-* Choix des contre-mesures et justification.
+
+
+# Choix des contre-mesures et justification.
 L'une des premières contre mesures mise en place est la mise à jour de notre système.
 ``` RUN apt-get update \
   && apt-get install -y \
@@ -63,4 +63,5 @@ dnssec-signzone -o l2-5.ephec-ti.be -N INCREMENT -t -k KSK_KEY /etc/bind/l2-5.ep
 La commande ci dessus gênera un nouveau fichier de zone signé sous la forme NOM_FICHIER.signed. Pour fichier on ira  le référencer dans le fichier de configuration named.conf
 
 ## Apercu des resultats
+![](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/secuDns.png)
 
