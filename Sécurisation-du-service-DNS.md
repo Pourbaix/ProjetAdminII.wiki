@@ -44,7 +44,8 @@ dnssec-validation auto;
 ```
 * on va ensuite generer 02 clés
 1. Key Signing Key(KSK)
-```dnssec-keygen -a RSASHA256 -b 2048 -f KSK l2-5.ephec-ti.be
+```
+dnssec-keygen -a RSASHA256 -b 2048 -f KSK l2-5.ephec-ti.be
 ```
 2. Zone Signing Key(ZSK)
 ```
