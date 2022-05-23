@@ -64,13 +64,13 @@ dnssec-signzone -o l2-5.ephec-ti.be -N INCREMENT -t -k KSK_KEY /etc/bind/l2-5.ep
 ```
 La commande ci dessus gênera un nouveau fichier de zone signé sous la forme NOM_FICHIER.signed. Pour fichier on ira  le référencer dans le fichier de configuration named.conf
 
-Enfin la dernière étape consiste à envoyer un DS record au responsable de la zone. Pour cela on utilisera la commande suivante dans le repertoire contenant nos differentes clés:
+Enfin la dernière étape consiste à envoyer un DS record au responsable de la zone. Pour cela on utilisera la commande suivante dans le répertoire contenant nos differentes clés:
 ```
 dnssec-dsfromkey \
 `grep -l key-signing *key`
 
 ```
-
+cette commande renverra 02 DS records, on enverra donc la plus longue au responsable de la zone.
 
 ## Apercu des resultats
 ![](https://github.com/Pourbaix/ProjetAdminII/blob/main/images/secuDns.png)
