@@ -190,4 +190,4 @@ Ici, on utilise les networks pour placer nos conteneurs dans des sortes d'enviro
 
 La configuration des networks se trouve à la fin du dossier. ON y précise un nom pour chaque network (qui est référencé lors de la création des conteneurs) et une range d'adresse (ici en /24) dans laquelle on va piocher nos adresses pour nos conteneurs. 
 
-Un point auquel il faut faire attention 
+Un point auquel il faut faire attention est que l'on ne peut pas utiliser la première adresse disponible normalement. Par exemple dans le réseau 192.168.0.0/24 l'adresse 192.168.0.1 est indisponible. Cette indisponibilité est due au fait que toutes les premières adresses des réseaux créés sont utilisées en interne par docker networks. Ces dernière ne sont donc pas alouable et cela peut mener à l'erreur 'Address already in use'.
