@@ -20,6 +20,8 @@ on y retrouve les fichiers suivants:
 
 
  **SMB**
+
+
 ce répertoire contient tous les fichiers nécessaire au fonctionnement du système de fichiers partagés. on y retrouve donc:
 
 
@@ -52,6 +54,8 @@ $ named -g
 ``` 
 
 1. SAMBA
+
+
 Une mise à jour de SAMBA requiere les deux commandes suivantes:
 
 ```
