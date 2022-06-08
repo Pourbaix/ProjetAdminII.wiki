@@ -118,9 +118,7 @@ Il faut également penser à mettre à jour la configuration du firewall mise en
 -   Date de réalisation: 26-04-2018
 -   Date de consultation: 07-06-2022
 
-### [4.](https://phoenixnap.com/kb/setup-install-squid-proxy-server-ubuntu
-
-)
+### [4.](https://phoenixnap.com/kb/setup-install-squid-proxy-server-ubuntu)
 
 -   Titre: How to Set Up & Install Squid Proxy Server on Ubuntu 18.04
 -   Auteur: Dejan Tucakov
