@@ -89,7 +89,7 @@ Pour sécuriser davantage le SOA interne, nous allons uniquement autoriser le r�
 
 Le proxy peut améliorer la sécurité des employés. En effet, ce dernier va prendre en charche toutes les requêtes vers internet pour diminuer le risque qu'encourent les postes employés sur internet.
 
-Pour installer un proxy
+On peut utiliser squid proxy comme serveur proxy. Voici le [lien](https://phoenixnap.com/kb/setup-install-squid-proxy-server-ubuntu) vers le tutoriel de configuration. Et [ici](https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-configure-proxy-on-ubuntu-18-04/) celui pour la configuration des postes client.
 
 ### **5. Firewall**:
 
@@ -97,5 +97,32 @@ Il faut également penser à mettre à jour la configuration du firewall mise en
 
 ## Bibliographie:
 
-https://en.wikipedia.org/wiki/DNS_spoofing
-https://ixnfo.com/en/configuring-fail2ban-for-bind9.html
+### [1.](https://en.wikipedia.org/wiki/DNS_spoofing)
+
+-   Titre: DNS spoofing
+-   Auteur: Wikipedia
+-   Date de réalisation: 15 mai 2022
+-   Date de consultation: 06-06-2022
+
+### [2.](https://ixnfo.com/en/configuring-fail2ban-for-bind9.html)
+
+-   Titre: Configuring Fail2Ban for Bind9
+-   Auteur: ?
+-   Date de réalisation: 09-06-2018
+-   Date de consultation: 06-06-2022
+
+### [3.](https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-configure-proxy-on-ubuntu-18-04/)
+
+-   Titre: How to configure proxy settings on Ubuntu 18.04
+-   Auteur: SHANE RAINVILLE
+-   Date de réalisation: 26-04-2018
+-   Date de consultation: 07-06-2022
+
+### [4.](https://phoenixnap.com/kb/setup-install-squid-proxy-server-ubuntu
+
+)
+
+-   Titre: How to Set Up & Install Squid Proxy Server on Ubuntu 18.04
+-   Auteur: Dejan Tucakov
+-   Date de réalisation: 15-02-2019
+-   Date de consultation: 07-06-2022
