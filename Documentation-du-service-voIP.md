@@ -104,9 +104,11 @@ En cas de disfonctionnement, il est tres recommandé de consulter les logs qui s
 
 ci dessous une liste des erreurs les plus courantes:
 1. mauvaise configuration des fichiers
-2. connexion internet indisponible
+2. serveur connexion internet indisponible
 3. mauvaise configuration du pare-feu
 4. mauvaise installation / configuration des clients sip
+
+
 
 
 
