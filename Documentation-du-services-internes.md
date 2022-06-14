@@ -140,20 +140,16 @@ En cas de disfonctionnement, n'hésitez pas a consulter les logs dans le répert
 
 Ci dessous une liste non exhaustives de quelques erreurs qui reviennent très souvent:
 
-* connexion interne momentanément interrompue
-* Erreur de syntaxe dans les fichiers de configuration
-* Mauvaise configuration du pare-feu
-* Ne pas redémarrer le service après avoir modifier des éléments
-
 
 | Description des symptômes | Description des problèmes | solutions | 
 |---|---|---|
-| serveurs indisponible| connexion internet momentanément interrompue | vérifier le routeur | 
-|  serveur Dns indisponible | port 53 indisponible|  vérifier la configuration du pare-feu|
-|  serveur partage de fichiers indisponible | port 53 indisponible|  vérifier la configuration du pare-feu|
- | serveur samba indisponible |  adresse IP du serveur incorrecte |  vérifier le fichier `sip.conf`| 
- | adresse sip introuvable| mauvais enregistrement de l'utilisateur| vérifier le fichier de configuration `users.conf`|
- |  appel interrompu |  mauvaise configuration des applications |  vérifier le fichier de configuration `extension.conf`|
+| serveurs indisponibles| connexion internet momentanément interrompue | vérifier le routeur | 
+|  serveur Dns introuvable | port 53 fermé|  vérifier la configuration du pare-feu|
+|  serveur partage de fichiers indisponible | port 445 fermé|  vérifier la configuration du pare-feu|
+ |  fichiers partagés indisponible |  mauvaise configuration des accès |  vérifier le fichier de configuration `smb.conf`| 
+ |échec des requêtes dns| mauvaise configuration du fichier de configuration| utiliser l'utilitaire `named-checkconf`|
+ |zone interne introuvable| mauvaise configuration du fichier de zone | utiliser l'utilitaire `named-checkzone`|
+
 
 
 
