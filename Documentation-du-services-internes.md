@@ -146,6 +146,16 @@ Ci dessous une liste non exhaustives de quelques erreurs qui reviennent très so
 * Ne pas redémarrer le service après avoir modifier des éléments
 
 
+| Description des symptômes | Description des problèmes | solutions | 
+|---|---|---|
+| serveurs indisponible| connexion internet momentanément interrompue | vérifier le routeur | 
+|  serveur Dns indisponible | port 53 indisponible|  vérifier la configuration du pare-feu|
+|  serveur partage de fichiers indisponible | port 53 indisponible|  vérifier la configuration du pare-feu|
+ | serveur samba indisponible |  adresse IP du serveur incorrecte |  vérifier le fichier `sip.conf`| 
+ | adresse sip introuvable| mauvais enregistrement de l'utilisateur| vérifier le fichier de configuration `users.conf`|
+ |  appel interrompu |  mauvaise configuration des applications |  vérifier le fichier de configuration `extension.conf`|
+
+
 
 
 
