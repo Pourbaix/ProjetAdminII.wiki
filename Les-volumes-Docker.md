@@ -14,18 +14,18 @@ Il existe trois types de volumes; les volumes dis volumes hôte ("Host Volumes")
 
 ### Volumes hôte:
 
-Ils sont définits avec la commande "docker run -v <host-url> <container-url>" et permmettent à l'utilisateur de choisir l'emplacement où les modifications seront stockée sur l'hôte. Dans la commande, on référence le dossier de l'hôte et le dossier qui est dans le conteneur.  
+Ils sont définits avec la commande "docker run -v <host-url> <container-url>" et permettent à l'utilisateur de choisir l'emplacement où les modifications seront stockée sur l'hôte. Dans la commande, on référence le dossier de l'hôte et le dossier qui est dans le conteneur.  
 
 
 ### Volumes anonymes:
 
-Ils sont définits avec la commande "docker run -v <container-url>". Cette fois on ne précise pas le dossier de l'hôte mais on indique uniquement le dossier du conteneur que l'on souhaite cibler. Il existe bien un dossier sur l'hôte qui est lié, mais il est cette fois généré par Docker automatiquement. C'est pourquoi ils sont nommé "volumes anonymes" car on ne possède pas la références du dossier qui a été lié sur la machine hôte.
+Ils sont définits avec la commande "docker run -v <container-url>". Cette fois on ne précise pas le dossier de l'hôte mais on indique uniquement le dossier du conteneur que l'on souhaite cibler. Il existe bien un dossier sur l'hôte qui est lié, mais il est cette fois généré par Docker automatiquement. C'est pourquoi ils sont nommés "volumes anonymes" car on ne possède pas la référence du dossier qui a été lié sur la machine hôte.
 
 ### Volumes nommés:
 
-Il est définit comme les volumes anonymes sauf que l'on précise un nom qui identifie le dossier utilisé sur la machine hôte. Donc le dossier est toujours généré automatiquement par Docker mais est identifié par un nom.
+Il est défini comme les volumes anonymes sauf que l'on précise un nom qui identifie le dossier utilisé sur la machine hôte. Donc le dossier est toujours généré automatiquement par Docker mais est identifié par un nom.
  
 ## Quel volume choisi ?
 
-Pour la configuration du service interne, nous avons choisis d'utiliser les volumes hôtes car ils nous permettent de choisir le lien de notre dossier se qui est avantageux pour nous car on peut donc utiliser les dossiers de notre projet qui sont sur git comme dossier partagé avec le conteneur.
+Pour la configuration du service interne, nous avons choisi d'utiliser les volumes hôtes car ils nous permettent de choisir le lien de notre dossier ce qui est avantageux pour nous car on peut donc utiliser les dossiers de notre projet qui sont sur git comme dossier partagé avec le conteneur.
 
