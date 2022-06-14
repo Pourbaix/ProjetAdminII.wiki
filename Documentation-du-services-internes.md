@@ -146,7 +146,7 @@ Ci dessous une liste non exhaustives de quelques erreurs qui reviennent très so
 | serveurs indisponibles| connexion internet momentanément interrompue | vérifier le routeur | 
 |  serveur Dns introuvable | port 53 fermé|  vérifier la configuration du pare-feu|
 |  serveur partage de fichiers indisponible | port 445 fermé|  vérifier la configuration du pare-feu|
- |  fichiers partagés indisponible |  mauvaise configuration des accès |  vérifier le fichier de configuration `smb.conf`| 
+ |  fichiers partagés indisponibles |  mauvaise configuration des accès |  vérifier le fichier de configuration `smb.conf`| 
  |échec des requêtes dns| mauvaise configuration du fichier de configuration| utiliser l'utilitaire `named-checkconf`|
  |zone interne introuvable| mauvaise configuration du fichier de zone | utiliser l'utilitaire `named-checkzone`|
 
