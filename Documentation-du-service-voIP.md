@@ -103,10 +103,16 @@ En cas de disfonctionnement, il est tres recommandé de consulter les logs qui s
 # Erreurs fréquentes
 
 ci dessous une liste des erreurs les plus courantes:
-1. mauvaise configuration des fichiers
-2. serveur connexion internet indisponible
-3. mauvaise configuration du pare-feu
-4. mauvaise installation / configuration des clients sip
+
+
+| Description des symptômes | Description des problèmes | solutions | 
+|---|---|---|
+| serveur indisponible| connexion internet momentanément interrompue | vérifier le routeur | 
+|  serveur indisponible | port 5060 non disponible|  vérifier la configuration du pare-feu|
+ | serveur indisponible |  adresse IP du serveur incorrecte |  vérifier le fichier `sip.conf`| 
+ | adresse sip introuvable| mauvais enregistrement de l'utilisateur| vérifier le fichier de configuration `users.conf`|
+ |  appel interrompu |  mauvaise configuration des applications |  vérifier le fichier de configuration `extension.conf`| 
+
 
 
 
