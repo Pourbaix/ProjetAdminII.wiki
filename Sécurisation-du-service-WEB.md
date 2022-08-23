@@ -2,14 +2,14 @@
 parmi les types d'attaques auxquelles s'exposent un serveur web, nous pouvons citer:
 * les attaques par **credential stuffing**: Ils utilisent les identifiants de connexion pour acceder aux comptes d'utilisateurs. Lorsque la tentative réussit, les assaillants peuvent mettre la main sur toutes sortes de données sensibles : coordonnées bancaires, adresses personnelles, numéros de téléphone, etc. Les données récupérées peuvent ensuite être utilisées pour commettre d'autres cybercrimes ou vendues sur le dark web.[[5]](https://www.globalsign.com/fr/blog/les-plus-grandes-menaces-pour-la-securite-web-surveiller-en-2021)
 
-**l'injection SQL**: C'est un type d'attaques sur une application web qui permet à un attaquant d'insérer des instructions SQL malveillantes pouvant potentiellement accéder a des données sensibles dans la base de données ou tout simplement supprimer les données déjà présentes.
+* **l'injection SQL**: C'est un type d'attaques sur une application web qui permet à un attaquant d'insérer des instructions SQL malveillantes pouvant potentiellement accéder a des données sensibles dans la base de données ou tout simplement supprimer les données déjà présentes.
 
-**les attaques DDoS**: ce type d'attaques consiste à rendre indisponible un serveur web en le surchargeant, soit par un grand nombre de sessions, ou de requêtes sur ce dernier. les attaquants mettent en place des botnets qui sont de vastes réseaux d'ordinateurs dit "zombie" et chaque zombie est programmé pour envoyer un grand nombre de requêtes au serveur.
+* **les attaques DDoS**: ce type d'attaques consiste à rendre indisponible un serveur web en le surchargeant, soit par un grand nombre de sessions, ou de requêtes sur ce dernier. les attaquants mettent en place des botnets qui sont de vastes réseaux d'ordinateurs dit "zombie" et chaque zombie est programmé pour envoyer un grand nombre de requêtes au serveur.
 
-**les attaques XSS** consiste à insérer du code malveillant dans des sites web en apparence fiable. Une attaque XSS se produit quand des cybercriminels injectent un script malveillant dans le contenu du site Web ciblé, qui est ensuite inclus dans le contenu dynamique reçu par le navigateur de la victime. Il est impossible pour le navigateur de différencier les balises valides de celles du hacker et il se contente donc de les exécuter.[[6]](https://www.kaspersky.fr/resource-center/definitions/what-is-a-cross-site-scripting-attack)
+* **les attaques XSS** consiste à insérer du code malveillant dans des sites web en apparence fiable. Une attaque XSS se produit quand des cybercriminels injectent un script malveillant dans le contenu du site Web ciblé, qui est ensuite inclus dans le contenu dynamique reçu par le navigateur de la victime. Il est impossible pour le navigateur de différencier les balises valides de celles du hacker et il se contente donc de les exécuter.[[6]](https://www.kaspersky.fr/resource-center/definitions/what-is-a-cross-site-scripting-attack)
 
 
-**Defacing** :  est une attaque dans laquelle des parties malveillantes pénètrent dans un site Web et remplacent le contenu du site par leurs propres messages. Les messages peuvent transmettre un message politique ou religieux, un blasphème ou tout autre contenu inapproprié qui embarrasserait les propriétaires de sites Web, ou un avis indiquant que le site Web a été piraté par un groupe de pirates spécifique.[[7]](https://www.imperva.com/learn/application-security/website-defacement-attack/)
+* **Defacing** :  est une attaque dans laquelle des parties malveillantes pénètrent dans un site Web et remplacent le contenu du site par leurs propres messages. Les messages peuvent transmettre un message politique ou religieux, un blasphème ou tout autre contenu inapproprié qui embarrasserait les propriétaires de sites Web, ou un avis indiquant que le site Web a été piraté par un groupe de pirates spécifique.[[7]](https://www.imperva.com/learn/application-security/website-defacement-attack/)
 
 
 # contre-mesures possibles
@@ -41,3 +41,6 @@ pour limiter les failles XSS, les développeurs doivent adopter un certain nombr
 
 
 # Justification et contre-mesures mises en place pour le service Web
+
+># HTTPS
+la sécurisation du service web passe premièrement par la mise en place du https qui permet de chiffrer les communications entre un client et le serveur Grace à l'acquisition et l’installation d’un certificat TLS/SSL auprès d’une Autorité de Certification reconnue.
