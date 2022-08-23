@@ -48,5 +48,52 @@ la sécurisation du service web passe premièrement par la mise en place du http
 Pour mettre en place HTTPS nous suivrons les étapes suivantes: 
 
 1. Activation du module ssl grâce a la commande:
-´sudo a2enmod ssl
-´
+```
+sudo a2enmod ssl
+```
+2. Recharger les config:
+
+```
+sudo systemctl reload apache2
+```
+
+3. Installation de [certbot](https://certbot.eff.org/) qui nous permettra d'obtenir des certificats valides
+```
+sudo apt install python3-certbot-apache
+```
+
+4. Générer les certificats:
+```
+sudo certbot --apache
+```
+Cette commande générera également d'autres questions afin vérifier les domaines pour lesquels on fait la demande de certificat et la redirection automatique de http vers https.
+
+### Accès a la DB
+Premièrement restreindre l'accès root via ssh sur le serveur de base de données hébergeant la base de données :_** En effet, si une personne mal intentionnée venait à réussir à entrer dans le VPS il n'aurait pas les droits de Root ce qui limitera l'impact de l'intrusion. Pour cela rendez-vous dans le fichier `/etc/ssh/sshd_config` et il faut modifier la ligne suivante comme indiquée: `PermitRootLogin no`. Ensuite il est préférable de relancer ssh avec la commande `systemctl restart ssh` (ou si systemctl n'est pas installé: `service ssh restart`).<br><br>  [[10]](https://github.com/Pourbaix/ProjetAdminII/wiki/S%C3%A9curisation/_edit)
+
+Controller l'accès a la base de données en elle même grâce a l'instructions suivante
+
+1. Changez le nom d'utilisateur et le mot de passe root, gardez-les forts.
+Le nom d'utilisateur par défaut de l'administrateur sur le serveur MySQL est "root".  un attaquant peut tenter d'accéder a ses autorisations . Pour rendre cette tâche plus difficile, il est important de renommer "root" en quelque chose d'autre et lui  fournir un mot de passe alphanumérique long et complexe.
+
+Pour renommer le nom d'utilisateur de l'administrateur, utilisez la commande rename dans la console MySQL :
+
+```
+ RENAME USER root TO new\_user;
+```
+Pour modifier le mot de passe d'un utilisateur, utilisez la commande de ligne de commande suivante :
+
+```
+ SET PASSWORD FOR 'username'@'%hostname' = PASSWORD('newpass');
+```
+2. Accorder les permissions minimales aux différents utilisateurs
+
+```
+GRANT SELECT ON db_wt.* TO 'username'@'%hostname';
+```
+
+## Injection SQL
+
+le site b2b.ephec-ti.be possédant des formulaires, Il est important de protéger la base de données des injections SQL pendant une insertions de données. Il existe de nombreuses fonctions en PHP permettant de se prémunir de ce type d'attaques telles que **mysqli_real_escape_string** ou **htmlSpecialChars** [[11]](https://codingstatus.com/how-to-prevent-sql-injection-in-php/#Way_to_Prevent_SQL_Injection_in_PHP). Ceci dit il est de la responsabilité du développeur de mettre en place ces pratiques 
+
+
