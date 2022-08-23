@@ -42,5 +42,11 @@ pour limiter les failles XSS, les développeurs doivent adopter un certain nombr
 
 # Justification et contre-mesures mises en place pour le service Web
 
-># HTTPS
+### HTTPS
 la sécurisation du service web passe premièrement par la mise en place du https qui permet de chiffrer les communications entre un client et le serveur Grace à l'acquisition et l’installation d’un certificat TLS/SSL auprès d’une Autorité de Certification reconnue.
+
+Pour mettre en place HTTPS nous suivrons les étapes suivantes: 
+
+1. Activation du module ssl grâce a la commande:
+´sudo a2enmod ssl
+´
