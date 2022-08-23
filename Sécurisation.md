@@ -7,7 +7,7 @@ En utilisant des VPS pour simuler notre réseau d'entreprise, il y a quelques ri
 1. **Attaque par bruteforce ou par dictionnaire:**<br>L'attaque type bruteforce est très répandue et est assez simple à mettre en oeuvre. Le principe est d'essayer un maximum de possibilités pour le mot de passe du VPS en se connectant pour arriver à avoir accès à ce dernier. Cette technique est longue mais peut s'avérer plutôt efficace avec le temps.<br><br>L'attaque par dictionnaire est plus subtile mais peut s'avérer plus efficace. Le principe est qu'au lieu d'essayer toutes les possibilités, on va utiliser des mots ou des combinaisons de mots qui existent. Cette technique est plus efficace dans le cas ou le mot de passe s'avère être une phrase ou un mot qui existe.<br><br>
 2. **Attaque DoS (Attaque par déni de service)**:<br>
    Le principe est assez simple, il sagit d'inonder le vps de demande de connexion à fin de le rendre inaccessible et inutilisable.
-3. **Utilisation du Nmap pour ensuite envoyer des données sur des ports sensibles**:<br>Le Nmap permet à l'attaquant de découvrir les ports qui sont ouverts sur notre vps et donc de pouvoir plus facilement cibler un service en particulier.
+3. **Utilisation du Nmap pour ensuite envoyer des données sur des ports sensibles**:<br>Le Nmap permet à l'attaquant de découvrir les ports qui sont ouverts sur notre vps et donc de pouvoir plus facilement cibler un service en particulier. [[10]](https://github.com/Pourbaix/ProjetAdminII/wiki/S%C3%A9curisation/_edit)
 
 ## Contres-mesures et bonnes pratiques:
 
