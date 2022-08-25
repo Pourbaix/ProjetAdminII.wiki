@@ -266,3 +266,5 @@ exten => contact,1,Goto(Direction,101,1)
 
 
 # APERCU DES RESULTATS
+Sur l'image suivante on peut voir un appel entre le directeur et la secretaire
+![](https://github.com/Pourbaix/ProjetAdminII/blob/main/voip/sip%20conf.png)
