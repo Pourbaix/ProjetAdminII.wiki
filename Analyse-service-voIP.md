@@ -120,11 +120,10 @@ Typiquement deux ports sont exposés:
 
 |SECTION|NUMERO|
 |---- |---- |
-|Hangar|400|
-|Atelier|300|
+|Atelier|400|
 |Compta global|200|
 |Compta 1|201|
 |Compta 2|202|
-|Commerciaux|500|
+|Commerciaux|300|
 |Secrétaria|101|
 |Direction|100|
